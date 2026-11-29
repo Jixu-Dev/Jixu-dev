@@ -4,9 +4,6 @@
   </a>
 </div>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/jixu-orbit.gif" alt="A softly rotating wireframe globe with India highlighted in lavender" width="220" />
-</p>
 
 <p align="center">
   <strong>Thoughtfully designed. Purposefully built.</strong><br/>
