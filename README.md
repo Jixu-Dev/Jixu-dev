@@ -10,8 +10,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Jixu-Dev/jixu-portfolio-website">Portfolio source</a>
-  &nbsp;·&nbsp;
   <a href="https://github.com/Jixu-Dev?tab=repositories">Explore repositories</a>
   &nbsp;·&nbsp;
   <a href="mailto:rohitgowda455@gmail.com">Let’s connect ↗</a>
