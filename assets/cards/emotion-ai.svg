@@ -1,18 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="176" viewBox="0 0 420 176" role="img" aria-label="Emotion AI Product">
-  <defs><style>@keyframes bobFace { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } } .anim { animation: bobFace 2.4s ease-in-out infinite; }</style></defs>
-  <rect x="4" y="4" width="412" height="168" rx="20" fill="#181920" stroke="#2B2D3A" stroke-width="1.5"/>
-  <text x="24" y="34" fill="#FFC845" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.4">02 · PYTHON ML / TYPESCRIPT</text>
-  <text x="394" y="34" text-anchor="end" fill="#6B7280" font-family="monospace" font-size="13" font-weight="700">↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="252" viewBox="0 0 420 252" role="img" aria-label="Emotion AI Product">
+  <defs><style>
+      @keyframes bob1 { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+      @keyframes bob2 { 0%, 100% { transform: translateY(-3px); } 50% { transform: translateY(3px); } }
+      @keyframes wave { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.5); } }
+      .f1 { animation: bob1 2.4s ease-in-out infinite; }
+      .f2 { animation: bob2 2.4s ease-in-out infinite; }
+      .w1 { animation: wave 1.2s ease-in-out infinite; transform-origin: 210px 110px; }
+      .w2 { animation: wave 1.2s ease-in-out 0.3s infinite; transform-origin: 210px 110px; }
+    </style></defs>
+  <rect x="4" y="4" width="412" height="244" rx="20" fill="#181920" stroke="#2B2D3A" stroke-width="1.5"/>
+  <!-- Top Visual Stage -->
+  <rect x="12" y="12" width="396" height="126" rx="14" fill="#232018"/>
   
-      <rect x="20" y="54" width="68" height="78" rx="16" fill="#22242E" stroke="#2F3241" stroke-width="1.5"/>
-      <g class="anim">
-        <circle cx="54" cy="93" r="22" fill="#FFC845"/>
-        <circle cx="47" cy="89" r="3" fill="#181920"/>
-        <circle cx="61" cy="89" r="3" fill="#181920"/>
-        <path d="M46 98c2.5 4 13.5 4 16 0" fill="none" stroke="#181920" stroke-width="2.6" stroke-linecap="round"/>
+      <!-- 3 Expressive Cartoon Mood Cards -->
+      <g class="f2">
+        <rect x="44" y="28" width="90" height="68" rx="14" fill="#14151B" stroke="#363225" stroke-width="1.5"/>
+        <circle cx="89" cy="56" r="16" fill="#4C9AFF"/>
+        <circle cx="84" cy="53" r="2.2" fill="#14151B"/>
+        <circle cx="94" cy="53" r="2.2" fill="#14151B"/>
+        <line x1="83" y1="61" x2="95" y2="61" stroke="#14151B" stroke-width="2.2" stroke-linecap="round"/>
+        <text x="89" y="87" text-anchor="middle" fill="#9CA3AF" font-family="monospace" font-size="9.5" font-weight="700">CALM</text>
       </g>
+      <g class="f1">
+        <rect x="156" y="20" width="108" height="78" rx="16" fill="#14151B" stroke="#FFC845" stroke-width="2"/>
+        <circle cx="210" cy="52" r="19" fill="#FFC845"/>
+        <circle cx="204" cy="48" r="2.6" fill="#14151B"/>
+        <circle cx="216" cy="48" r="2.6" fill="#14151B"/>
+        <path d="M202 56c2.5 4.5 13.5 4.5 16 0" fill="none" stroke="#14151B" stroke-width="2.5" stroke-linecap="round"/>
+        <text x="210" y="88" text-anchor="middle" fill="#FFC845" font-family="monospace" font-size="10" font-weight="800">JOY 96%</text>
+      </g>
+      <g class="f2">
+        <rect x="286" y="28" width="90" height="68" rx="14" fill="#14151B" stroke="#363225" stroke-width="1.5"/>
+        <circle cx="331" cy="56" r="16" fill="#FF6B4A"/>
+        <circle cx="326" cy="53" r="2.2" fill="#14151B"/>
+        <circle cx="336" cy="53" r="2.2" fill="#14151B"/>
+        <path d="M325 60c2 3 10 3 12 0" fill="none" stroke="#14151B" stroke-width="2.2" stroke-linecap="round"/>
+        <text x="331" y="87" text-anchor="middle" fill="#9CA3AF" font-family="monospace" font-size="9.5" font-weight="700">HYPE</text>
+      </g>
+      <!-- Audio / Sentiment Waveform -->
+      <rect class="w1" x="128" y="106" width="6" height="14" rx="3" fill="#4C9AFF"/>
+      <rect class="w2" x="142" y="102" width="6" height="20" rx="3" fill="#FFC845"/>
+      <rect class="w1" x="156" y="105" width="6" height="16" rx="3" fill="#3ECF8E"/>
+      <rect class="w2" x="258" y="105" width="6" height="16" rx="3" fill="#3ECF8E"/>
+      <rect class="w1" x="272" y="102" width="6" height="20" rx="3" fill="#FFC845"/>
+      <rect class="w2" x="286" y="106" width="6" height="14" rx="3" fill="#FF6B4A"/>
     
-  <text x="106" y="82" fill="#F7F2E8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="19.5" font-weight="800" letter-spacing="-0.3">Emotion AI Product</text>
-  <text x="106" y="108" fill="#9CA3AF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13">Real-time sentiment analysis engine</text>
-  <text x="106" y="126" fill="#9CA3AF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13">with Python ML & modern UI.</text>
+  <!-- Bottom Editorial Info -->
+  <text x="24" y="166" fill="#FFC845" font-family="monospace" font-size="10.5" font-weight="800" letter-spacing="1.4">PYTHON ML · TYPESCRIPT</text>
+  <text x="394" y="166" text-anchor="end" fill="#6B7280" font-family="monospace" font-size="13" font-weight="700">↗</text>
+  <text x="24" y="196" fill="#F7F2E8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="19.5" font-weight="800" letter-spacing="-0.3">Emotion AI Product</text>
+  <text x="24" y="220" fill="#9CA3AF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13">Real-time sentiment analysis & mood intelligence.</text>
 </svg>

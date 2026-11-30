@@ -1,15 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="176" viewBox="0 0 420 176" role="img" aria-label="Pathfinding Visualizer">
-  <defs><style>@keyframes ping { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.25); } } .anim { animation: ping 1.8s ease-in-out infinite; transform-origin: 70px 78px; }</style></defs>
-  <rect x="4" y="4" width="412" height="168" rx="20" fill="#181920" stroke="#2B2D3A" stroke-width="1.5"/>
-  <text x="24" y="34" fill="#3ECF8E" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.4">04 · ALGORITHMS / CANVAS</text>
-  <text x="394" y="34" text-anchor="end" fill="#6B7280" font-family="monospace" font-size="13" font-weight="700">↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="252" viewBox="0 0 420 252" role="img" aria-label="Pathfinding Visualizer">
+  <defs><style>
+      @keyframes drawPath { 0% { stroke-dashoffset: 260; } 55%, 100% { stroke-dashoffset: 0; } }
+      @keyframes targetPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.25); } }
+      .path { stroke-dasharray: 260; animation: drawPath 3.2s ease-in-out infinite; }
+      .target { animation: targetPulse 1.6s ease-in-out infinite; transform-origin: 344px 44px; }
+    </style></defs>
+  <rect x="4" y="4" width="412" height="244" rx="20" fill="#181920" stroke="#2B2D3A" stroke-width="1.5"/>
+  <!-- Top Visual Stage -->
+  <rect x="12" y="12" width="396" height="126" rx="14" fill="#17231E"/>
   
-      <rect x="20" y="54" width="68" height="78" rx="16" fill="#22242E" stroke="#2F3241" stroke-width="1.5"/>
-      <path d="M36 110 L36 90 L54 90 L54 78 L70 78" fill="none" stroke="#3ECF8E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="36" cy="110" r="5" fill="#FFC845"/>
-      <circle class="anim" cx="70" cy="78" r="5" fill="#FF6B4A"/>
+      <rect x="34" y="18" width="352" height="114" rx="12" fill="#14151B" stroke="#263B32" stroke-width="1.5"/>
+      <!-- Maze Grid Cells -->
+      <g fill="#1F242D">
+        <rect x="52" y="32" width="24" height="24" rx="5"/><rect x="84" y="32" width="24" height="24" rx="5"/><rect x="116" y="32" width="24" height="24" rx="5"/>
+        <rect x="148" y="32" width="24" height="24" rx="5" fill="#2E3646"/><rect x="180" y="32" width="24" height="24" rx="5"/><rect x="212" y="32" width="24" height="24" rx="5"/>
+        <rect x="244" y="32" width="24" height="24" rx="5" fill="#2E3646"/><rect x="276" y="32" width="24" height="24" rx="5"/><rect x="308" y="32" width="24" height="24" rx="5"/>
+        <rect x="52" y="64" width="24" height="24" rx="5"/><rect x="84" y="64" width="24" height="24" rx="5" fill="#2E3646"/><rect x="116" y="64" width="24" height="24" rx="5"/>
+        <rect x="148" y="64" width="24" height="24" rx="5"/><rect x="180" y="64" width="24" height="24" rx="5"/><rect x="212" y="64" width="24" height="24" rx="5" fill="#2E3646"/>
+        <rect x="244" y="64" width="24" height="24" rx="5"/><rect x="276" y="64" width="24" height="24" rx="5"/><rect x="308" y="64" width="24" height="24" rx="5"/>
+        <rect x="52" y="96" width="24" height="24" rx="5"/><rect x="84" y="96" width="24" height="24" rx="5"/><rect x="116" y="96" width="24" height="24" rx="5"/>
+        <rect x="148" y="96" width="24" height="24" rx="5"/><rect x="180" y="96" width="24" height="24" rx="5" fill="#2E3646"/><rect x="212" y="96" width="24" height="24" rx="5"/>
+        <rect x="244" y="96" width="24" height="24" rx="5"/><rect x="276" y="96" width="24" height="24" rx="5"/><rect x="308" y="96" width="24" height="24" rx="5"/>
+      </g>
+      <!-- Animated Shortest Path -->
+      <path class="path" d="M64 108 L128 108 L128 76 L192 76 L192 44 L224 44 L256 76 L320 76 L344 44" fill="none" stroke="#3ECF8E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="64" cy="108" r="8" fill="#FFC845"/>
+      <circle class="target" cx="344" cy="44" r="8" fill="#FF6B4A"/>
     
-  <text x="106" y="82" fill="#F7F2E8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="19.5" font-weight="800" letter-spacing="-0.3">Pathfinding Visualizer</text>
-  <text x="106" y="108" fill="#9CA3AF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13">Interactive Dijkstra's algorithm</text>
-  <text x="106" y="126" fill="#9CA3AF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13">with maze generation & motion.</text>
+  <!-- Bottom Editorial Info -->
+  <text x="24" y="166" fill="#3ECF8E" font-family="monospace" font-size="10.5" font-weight="800" letter-spacing="1.4">ALGORITHMS · DIJKSTRA</text>
+  <text x="394" y="166" text-anchor="end" fill="#6B7280" font-family="monospace" font-size="13" font-weight="700">↗</text>
+  <text x="24" y="196" fill="#F7F2E8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="19.5" font-weight="800" letter-spacing="-0.3">Pathfinding Visualizer</text>
+  <text x="24" y="220" fill="#9CA3AF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13">Interactive shortest-path & maze generator.</text>
 </svg>

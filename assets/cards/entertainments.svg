@@ -1,16 +1,38 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="176" viewBox="0 0 420 176" role="img" aria-label="Jixu Entertainments">
-  <defs><style>@keyframes pulsePlay { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } } .anim { animation: pulsePlay 2.2s ease-in-out infinite; transform-origin: 54px 93px; }</style></defs>
-  <rect x="4" y="4" width="412" height="168" rx="20" fill="#181920" stroke="#2B2D3A" stroke-width="1.5"/>
-  <text x="24" y="34" fill="#FF6B4A" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.4">01 · NEXT.JS / TYPESCRIPT</text>
-  <text x="394" y="34" text-anchor="end" fill="#6B7280" font-family="monospace" font-size="13" font-weight="700">↗</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="252" viewBox="0 0 420 252" role="img" aria-label="Jixu Entertainments">
+  <defs><style>
+      @keyframes playPulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+      @keyframes cardFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+      .play { animation: playPulse 2s ease-in-out infinite; transform-origin: 210px 76px; }
+      .poster { animation: cardFloat 3s ease-in-out infinite; }
+    </style></defs>
+  <rect x="4" y="4" width="412" height="244" rx="20" fill="#181920" stroke="#2B2D3A" stroke-width="1.5"/>
+  <!-- Top Visual Stage -->
+  <rect x="12" y="12" width="396" height="126" rx="14" fill="#241B1E"/>
   
-      <rect x="20" y="54" width="68" height="78" rx="16" fill="#22242E" stroke="#2F3241" stroke-width="1.5"/>
-      <rect x="30" y="72" width="48" height="42" rx="9" fill="#FF6B4A"/>
-      <g class="anim"><polygon points="49,84 49,102 64,93" fill="#F7F2E8"/></g>
-      <circle cx="42" cy="64" r="3" fill="#FFC845"/>
-      <circle cx="52" cy="64" r="3" fill="#3ECF8E"/>
+      <!-- Mini streaming app window -->
+      <rect x="34" y="18" width="352" height="114" rx="12" fill="#14151B" stroke="#362A2E" stroke-width="1.5"/>
+      <circle cx="50" cy="31" r="3.5" fill="#FF6B4A"/>
+      <circle cx="62" cy="31" r="3.5" fill="#FFC845"/>
+      <circle cx="74" cy="31" r="3.5" fill="#3ECF8E"/>
+      <!-- Side movie posters -->
+      <rect class="poster" x="48" y="46" width="62" height="72" rx="8" fill="#2A2126" stroke="#3F2E34" stroke-width="1.2"/>
+      <rect class="poster" x="56" y="54" width="46" height="34" rx="5" fill="#FFC845" fill-opacity="0.85"/>
+      <rect class="poster" x="56" y="95" width="36" height="6" rx="3" fill="#6B7280"/>
+      <rect class="poster" x="310" y="46" width="62" height="72" rx="8" fill="#2A2126" stroke="#3F2E34" stroke-width="1.2"/>
+      <rect class="poster" x="318" y="54" width="46" height="34" rx="5" fill="#4C9AFF" fill-opacity="0.85"/>
+      <rect class="poster" x="318" y="95" width="36" height="6" rx="3" fill="#6B7280"/>
+      <!-- Center featured player -->
+      <rect x="122" y="42" width="176" height="78" rx="10" fill="#261D21" stroke="#FF6B4A" stroke-width="1.5"/>
+      <g class="play">
+        <circle cx="210" cy="76" r="20" fill="#FF6B4A"/>
+        <polygon points="205,67 205,85 220,76" fill="#F7F2E8"/>
+      </g>
+      <rect x="142" y="106" width="136" height="4" rx="2" fill="#3D2E34"/>
+      <rect x="142" y="106" width="84" height="4" rx="2" fill="#FFC845"/>
     
-  <text x="106" y="82" fill="#F7F2E8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="19.5" font-weight="800" letter-spacing="-0.3">Jixu Entertainments</text>
-  <text x="106" y="108" fill="#9CA3AF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13">Curated streaming index for Movies,</text>
-  <text x="106" y="126" fill="#9CA3AF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13">Anime, Manga & Live TV.</text>
+  <!-- Bottom Editorial Info -->
+  <text x="24" y="166" fill="#FF6B4A" font-family="monospace" font-size="10.5" font-weight="800" letter-spacing="1.4">NEXT.JS · REACT · TS</text>
+  <text x="394" y="166" text-anchor="end" fill="#6B7280" font-family="monospace" font-size="13" font-weight="700">↗</text>
+  <text x="24" y="196" fill="#F7F2E8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="19.5" font-weight="800" letter-spacing="-0.3">Jixu Entertainments</text>
+  <text x="24" y="220" fill="#9CA3AF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13">Verified streaming index for Movies, Anime & Live TV.</text>
 </svg>
