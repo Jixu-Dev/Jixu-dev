@@ -1,23 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="68" viewBox="0 0 840 68" role="img" aria-label="Live Telemetry - GitHub Stats and Snake">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="72" viewBox="0 0 840 72" role="img" aria-label="Live Telemetry - GitHub Stats and Snake">
   <defs>
-    <linearGradient id="g-stats" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#1b1630"/>
-      <stop offset="55%" stop-color="#241c3d"/>
-      <stop offset="100%" stop-color="#171426"/>
-    </linearGradient>
     <pattern id="dots-stats" width="12" height="12" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.1" fill="#ffd166" fill-opacity="0.14"/>
+      <circle cx="2" cy="2" r="1.2" fill="#FFD93D" fill-opacity="0.22"/>
     </pattern>
+    <style>
+      @keyframes bar1 { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.55); } }
+      @keyframes bar2 { 0%, 100% { transform: scaleY(0.65); } 50% { transform: scaleY(1); } }
+      @keyframes bar3 { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.45); } }
+      .b1 { animation: bar1 1.4s ease-in-out infinite; transform-origin: 31px 41px; }
+      .b2 { animation: bar2 1.4s ease-in-out infinite; transform-origin: 39px 41px; }
+      .b3 { animation: bar3 1.4s ease-in-out infinite; transform-origin: 47px 41px; }
+    </style>
   </defs>
-  <rect x="10" y="10" width="822" height="50" rx="14" fill="#ffd166"/>
-  <rect x="4" y="4" width="822" height="50" rx="14" fill="url(#g-stats)" stroke="#09080f" stroke-width="3.5"/>
-  <rect x="4" y="4" width="822" height="50" rx="14" fill="url(#dots-stats)"/>
-  <rect x="18" y="13" width="44" height="32" rx="9" fill="#9a8cff" stroke="#09080f" stroke-width="2.5"/>
-  <rect x="27" y="31" width="5" height="9" rx="1.5" fill="#09080f"/>
-  <rect x="35" y="25" width="5" height="15" rx="1.5" fill="#09080f"/>
-  <rect x="43" y="20" width="5" height="20" rx="1.5" fill="#09080f"/>
-  <text x="76" y="36" fill="#f7f5ff" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="21" font-weight="900" letter-spacing="1.2">LIVE TELEMETRY</text>
-  <text x="266" y="35" fill="#ffd166" font-family="monospace" font-size="14" font-weight="700" letter-spacing="1.5">//  STATS, STREAK &amp; SNAKE</text>
-  <rect x="698" y="16" width="112" height="26" rx="13" fill="#5ce1e6" stroke="#09080f" stroke-width="2.2"/>
-  <text x="714" y="33" fill="#09080f" font-family="monospace" font-size="11.5" font-weight="900" letter-spacing="0.8">ONLINE NOW</text>
+  <rect x="10" y="10" width="822" height="54" rx="16" fill="#141414"/>
+  <rect x="4" y="4" width="822" height="54" rx="16" fill="#FFF8E7" stroke="#141414" stroke-width="3.5"/>
+  <rect x="4" y="4" width="822" height="54" rx="16" fill="url(#dots-stats)"/>
+  <rect x="18" y="13" width="46" height="36" rx="10" fill="#6BCB77" stroke="#141414" stroke-width="2.8"/>
+  <rect class="b1" x="28" y="29" width="6" height="13" rx="2" fill="#141414"/>
+  <rect class="b2" x="37" y="22" width="6" height="20" rx="2" fill="#FFD93D" stroke="#141414" stroke-width="1.5"/>
+  <rect class="b3" x="46" y="19" width="6" height="23" rx="2" fill="#FF6B6B" stroke="#141414" stroke-width="1.5"/>
+  <text x="78" y="38" fill="#141414" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif" font-size="22" font-weight="900" letter-spacing="0.8">LIVE TELEMETRY</text>
+  <text x="274" y="37" fill="#D97706" font-family="monospace" font-size="14" font-weight="900" letter-spacing="1">// STATS, STREAK &amp; SNAKE</text>
+  <rect x="692" y="17" width="118" height="28" rx="14" fill="#FF6B6B" stroke="#141414" stroke-width="2.5"/>
+  <text x="710" y="35" fill="#FFFFFF" font-family="monospace" font-size="11.5" font-weight="900">ACTIVE 24/7</text>
 </svg>

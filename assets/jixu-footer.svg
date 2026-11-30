@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="110" viewBox="0 0 840 110" role="img" aria-label="Cartoon Robot and Rocket Footer">
+  <defs>
+    <pattern id="f-dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#4D96FF" fill-opacity="0.16"/>
+    </pattern>
+    <style>
+      @keyframes floatBot { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      @keyframes waveArm { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-18deg); } }
+      @keyframes rocketBob { 0%, 100% { transform: translateY(0px) rotate(12deg); } 50% { transform: translateY(-7px) rotate(16deg); } }
+      .bot { animation: floatBot 2.4s ease-in-out infinite; }
+      .arm { animation: waveArm 1.1s ease-in-out infinite; transform-origin: 96px 56px; }
+      .rocket { animation: rocketBob 2s ease-in-out infinite; transform-origin: 760px 55px; }
+    </style>
+  </defs>
+  <rect x="10" y="10" width="822" height="90" rx="20" fill="#141414"/>
+  <rect x="4" y="4" width="822" height="90" rx="20" fill="#FFF8E7" stroke="#141414" stroke-width="3.5"/>
+  <rect x="4" y="4" width="822" height="90" rx="20" fill="url(#f-dots)"/>
+
+  <!-- Cute Animated Cartoon Robot Buddy -->
+  <g class="bot">
+    <line x1="66" y1="18" x2="66" y2="28" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="66" cy="16" r="4.5" fill="#FF6B6B" stroke="#141414" stroke-width="2"/>
+    <rect x="42" y="28" width="48" height="36" rx="12" fill="#FFD93D" stroke="#141414" stroke-width="3"/>
+    <rect x="50" y="36" width="32" height="18" rx="6" fill="#4D96FF" stroke="#141414" stroke-width="2"/>
+    <circle cx="59" cy="44" r="3" fill="#FFFFFF"/>
+    <circle cx="73" cy="44" r="3" fill="#FFFFFF"/>
+    <path d="M61 49c2 3 8 3 10 0" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+    <rect x="48" y="64" width="36" height="16" rx="6" fill="#6BCB77" stroke="#141414" stroke-width="2.8"/>
+    <g class="arm">
+      <path d="M90 56 L106 42" stroke="#141414" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="107" cy="40" r="4.5" fill="#FFD93D" stroke="#141414" stroke-width="2.2"/>
+    </g>
+  </g>
+
+  <!-- Center Text -->
+  <text x="420" y="44" text-anchor="middle" fill="#141414" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif" font-size="20" font-weight="900">THANKS FOR VISITING JIXU'S STUDIO!</text>
+  <text x="420" y="70" text-anchor="middle" fill="#4D96FF" font-family="monospace" font-size="13.5" font-weight="900">CURIOUS BY NATURE · BUILT WITH CARE IN MUMBAI, INDIA</text>
+
+  <!-- Animated Cartoon Rocket -->
+  <g class="rocket">
+    <path d="M760 22 C772 34 774 54 768 68 L752 68 C746 54 748 34 760 22 Z" fill="#FFFFFF" stroke="#141414" stroke-width="3"/>
+    <path d="M760 22 C766 28 769 34 770 38 L750 38 C751 34 754 28 760 22 Z" fill="#FF6B6B" stroke="#141414" stroke-width="2.5"/>
+    <circle cx="760" cy="49" r="6" fill="#4D96FF" stroke="#141414" stroke-width="2.2"/>
+    <path d="M752 58 L742 68 L752 68 Z" fill="#FF6B6B" stroke="#141414" stroke-width="2.2"/>
+    <path d="M768 58 L778 68 L768 68 Z" fill="#FF6B6B" stroke="#141414" stroke-width="2.2"/>
+    <path d="M755 68 L760 82 L765 68 Z" fill="#FFD93D" stroke="#141414" stroke-width="2"/>
+  </g>
+</svg>

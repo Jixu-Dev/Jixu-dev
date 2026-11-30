@@ -1,22 +1,22 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/jixu-hero-cartoon.jpg" alt="Cartoon illustration of Rohit (JIXU) coding in his creative tech studio with a robot sidekick" width="100%" />
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/jixu-hero-cartoon.jpg" alt="Bright 2D cartoon illustration of Rohit (JIXU) coding at his sunlit desk with a yellow-and-blue robot buddy" width="100%" />
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=23&duration=2400&pause=800&color=5CE1E6&center=true&vCenter=true&repeat=true&width=820&height=44&lines=HEY!+I'M+ROHIT+GOWDA+(JIXU)+%E2%9A%A1;Developer+%C2%B7+Designer+%C2%B7+Creative+Technologist;Crafting+Cartoon-Sharp+UIs+%26+Full-Stack+Systems;Exploring+AI%2C+Data+Analytics+%26+Interactive+Code" alt="Animated JIXU intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=700&size=24&duration=2200&pause=750&color=FFD93D&center=true&vCenter=true&repeat=true&width=820&height=46&lines=HEY!+I'M+ROHIT+GOWDA+(JIXU)+%F0%9F%91%8B;Developer+%C2%B7+Designer+%C2%B7+Creative+Technologist;Building+Playful%2C+Purposeful+Web+Apps;Exploring+APIs%2C+AI%2C+Data+%26+Interactive+UI" alt="Animated JIXU intro" />
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/rohit-g-career">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-1a162d?style=for-the-badge&logo=linkedin&logoColor=5ce1e6&labelColor=09080f" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-4D96FF?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=141414" alt="LinkedIn" />
   </a>
   <a href="mailto:rohitgowda455@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say_Hello-1a162d?style=for-the-badge&logo=gmail&logoColor=ff7edb&labelColor=09080f" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Say_Hello-FF6B6B?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=141414" alt="Email" />
   </a>
   <a href="https://github.com/Jixu-Dev?tab=repositories">
-    <img src="https://img.shields.io/badge/Quests-Explore_Repos-1a162d?style=for-the-badge&logo=github&logoColor=ffd166&labelColor=09080f" alt="Repositories" />
+    <img src="https://img.shields.io/badge/Quests-Explore_Repos-FFD93D?style=for-the-badge&logo=github&logoColor=FFD93D&labelColor=141414" alt="Repositories" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=Jixu-Dev&style=for-the-badge&color=9a8cff&label=VISITORS&labelColor=09080f" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=Jixu-Dev&style=for-the-badge&color=6BCB77&label=VISITORS&labelColor=141414" alt="Profile Views" />
 </p>
 
 <br/>
@@ -26,25 +26,25 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/jixu-character-sheet.svg" alt="JIXU Player Bio and Skill Meters" width="100%" />
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/jixu-character-sheet.svg" alt="JIXU Player Bio and Animated Power Meters" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/jixu-superpowers-comic.jpg" alt="3-Panel Cartoon Comic Strip: UI Design Craft, Full-Stack Robot, and AI & Data Rocket" width="100%" />
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/jixu-superpowers-comic.jpg" alt="3-Panel Cartoon Comic Strip: UI Craft, Full-Stack Robot, and AI & Data Explorer" width="100%" />
 </p>
 
 <div align="center">
 
-| 🎨 **Interface Craft** | ⚡ **Full-Stack Engineering** | 🧠 **AI, Data & Exploration** |
+| 🎨 **Interface Craft** | 🤖 **Full-Stack Engineering** | 🔭 **AI, Data & Exploration** |
 | :---: | :---: | :---: |
-| Typography, bold visual systems, responsive layouts & micro-interactions | React, Next.js, TypeScript, Node.js REST APIs & MongoDB backends | Python ML, SQL, Power BI, GitHub analytics & creative tooling |
+| Typography, playful visual systems, responsive layouts & micro-interactions | React, Next.js, TypeScript, Node.js REST APIs & MongoDB backends | Python ML, SQL, Power BI, GitHub analytics & creative tooling |
 
 </div>
 
 <br/>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/headers/builds.svg" alt="Featured Builds - Click any card to launch" width="100%" />
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/headers/builds.svg" alt="Featured Builds - Click any card" width="100%" />
 </p>
 
 <table align="center" width="100%">
@@ -97,8 +97,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/How_I_Build-Understand_%E2%86%92_Shape_%E2%86%92_Build_%E2%86%92_Refine-1a162d?style=for-the-badge&color=9a8cff&labelColor=09080f" alt="Build Workflow" />
-  <img src="https://img.shields.io/badge/Exploring-SQL_%C2%B7_Power_BI_%C2%B7_Data_Analytics-1a162d?style=for-the-badge&color=5ce1e6&labelColor=09080f" alt="Exploring" />
+  <img src="https://img.shields.io/badge/Workflow-Understand_%E2%86%92_Shape_%E2%86%92_Build_%E2%86%92_Refine-4D96FF?style=for-the-badge&labelColor=141414" alt="Build Workflow" />
+  <img src="https://img.shields.io/badge/Exploring-SQL_%C2%B7_Power_BI_%C2%B7_Data_Analytics-6BCB77?style=for-the-badge&labelColor=141414" alt="Exploring" />
 </p>
 
 <br/>
@@ -108,7 +108,7 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Jixu-Dev&background=13111c&border=9a8cff&stroke=262040&ring=ff7edb&fire=ffd166&currStreakLabel=5ce1e6&sideLabels=f7f5ff&currStreakNum=ffffff&sideNums=ffffff&dates=9e98b5" alt="GitHub Streak Stats" />
+  <img src="https://streak-stats.demolab.com/?user=Jixu-Dev&background=FFF8E7&border=141414&stroke=E5DEC9&ring=FF6B6B&fire=FFD93D&currStreakLabel=4D96FF&sideLabels=141414&currStreakNum=141414&sideNums=141414&dates=4B5563" alt="GitHub Streak Stats" />
 </p>
 
 <p align="center">
@@ -118,19 +118,18 @@
 <br/>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/headers/connect.svg" alt="Team Up - Let's build something wild" width="100%" />
-</p>
-
-<p align="center">
-  <strong>Curious by nature. Building with care from Mumbai, India.</strong><br/>
-  Have a cool idea, product, or collaboration in mind? Let’s make it real! 🚀
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/headers/connect.svg" alt="Team Up - Let's build something awesome" width="100%" />
 </p>
 
 <p align="center">
   <a href="mailto:rohitgowda455@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-rohitgowda455%40gmail.com-ff7edb?style=for-the-badge&logo=gmail&logoColor=09080f&labelColor=09080f" alt="Email Rohit" />
+    <img src="https://img.shields.io/badge/EMAIL-rohitgowda455%40gmail.com-FF6B6B?style=for-the-badge&logo=gmail&logoColor=FFFFFF&labelColor=141414" alt="Email Rohit" />
   </a>
   <a href="https://linkedin.com/in/rohit-g-career">
-    <img src="https://img.shields.io/badge/LINKEDIN-Rohit_Gowda-5ce1e6?style=for-the-badge&logo=linkedin&logoColor=09080f&labelColor=09080f" alt="LinkedIn Profile" />
+    <img src="https://img.shields.io/badge/LINKEDIN-Rohit_Gowda-4D96FF?style=for-the-badge&logo=linkedin&logoColor=FFFFFF&labelColor=141414" alt="LinkedIn Profile" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/jixu-footer.svg" alt="Animated Cartoon Robot and Rocket Footer" width="100%" />
 </p>

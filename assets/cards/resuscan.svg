@@ -1,34 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="186" viewBox="0 0 420 186" role="img" aria-label="ResuScan">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" role="img" aria-label="ResuScan">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#1a162d"/>
-      <stop offset="100%" stop-color="#110f1d"/>
-    </linearGradient>
-    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.1" fill="#9a8cff" fill-opacity="0.12"/>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#4D96FF" fill-opacity="0.18"/>
     </pattern>
+    <style>@keyframes scan { 0%, 100% { transform: translate(0, 0); } 50% { transform: translate(-4px, -5px); } } .anim { animation: scan 2s ease-in-out infinite; }</style>
   </defs>
-  <rect x="10" y="10" width="402" height="168" rx="18" fill="#9a8cff"/>
-  <rect x="4" y="4" width="402" height="168" rx="18" fill="url(#bg)" stroke="#09080f" stroke-width="3.5"/>
-  <rect x="4" y="4" width="402" height="168" rx="18" fill="url(#dots)"/>
-  <rect x="20" y="16" width="82" height="22" rx="11" fill="#5ce1e6" stroke="#09080f" stroke-width="2.2"/>
-  <text x="61" y="31" text-anchor="middle" fill="#09080f" font-family="monospace" font-size="11" font-weight="900">QUEST 05</text>
-  <rect x="312" y="16" width="78" height="22" rx="11" fill="#262040" stroke="#9a8cff" stroke-width="1.8"/>
-  <text x="351" y="31" text-anchor="middle" fill="#9a8cff" font-family="monospace" font-size="10.5" font-weight="800">OPEN ↗</text>
+  <rect x="10" y="10" width="402" height="172" rx="18" fill="#141414"/>
+  <rect x="4" y="4" width="402" height="172" rx="18" fill="#FFF8E7" stroke="#141414" stroke-width="3.5"/>
+  <rect x="4" y="4" width="402" height="172" rx="18" fill="url(#dots)"/>
+  <rect x="18" y="16" width="84" height="24" rx="12" fill="#FFD93D" stroke="#141414" stroke-width="2.4"/>
+  <text x="60" y="32" text-anchor="middle" fill="#141414" font-family="monospace" font-size="11" font-weight="900">QUEST 05</text>
+  <rect x="310" y="16" width="80" height="24" rx="12" fill="#FFFFFF" stroke="#141414" stroke-width="2.4"/>
+  <text x="350" y="32" text-anchor="middle" fill="#141414" font-family="monospace" font-size="10.5" font-weight="900">OPEN ↗</text>
   <g transform="translate(0, 12)">
     
-      <rect x="29" y="38" width="42" height="50" rx="7" fill="#f7f5ff" stroke="#09080f" stroke-width="3"/>
-      <line x1="37" y1="50" x2="62" y2="50" stroke="#9a8cff" stroke-width="3.5" stroke-linecap="round"/>
-      <line x1="37" y1="60" x2="57" y2="60" stroke="#09080f" stroke-width="3" stroke-linecap="round"/>
-      <line x1="37" y1="70" x2="52" y2="70" stroke="#09080f" stroke-width="3" stroke-linecap="round"/>
-      <circle cx="67" cy="74" r="11" fill="#ffd166" stroke="#09080f" stroke-width="3"/>
-      <line x1="75" y1="82" x2="82" y2="89" stroke="#09080f" stroke-width="4" stroke-linecap="round"/>
+      <rect x="28" y="38" width="42" height="50" rx="7" fill="#FFFFFF" stroke="#141414" stroke-width="3"/>
+      <line x1="36" y1="50" x2="61" y2="50" stroke="#4D96FF" stroke-width="3.5" stroke-linecap="round"/>
+      <line x1="36" y1="60" x2="56" y2="60" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+      <line x1="36" y1="70" x2="51" y2="70" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+      <g class="anim">
+        <circle cx="67" cy="74" r="11" fill="#FFD93D" stroke="#141414" stroke-width="3"/>
+        <line x1="75" y1="82" x2="82" y2="89" stroke="#141414" stroke-width="4" stroke-linecap="round"/>
+      </g>
     
   </g>
-  <text x="102" y="74" fill="#ffffff" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="21" font-weight="900">ResuScan</text>
-  <text x="102" y="100" fill="#cfcbe0" font-family="'Segoe UI', Arial, sans-serif" font-size="13">AI-ready resume scanner and ATS</text>
-  <text x="102" y="118" fill="#cfcbe0" font-family="'Segoe UI', Arial, sans-serif" font-size="13">compatibility analyzer.</text>
-  <rect x="102" y="132" width="286" height="26" rx="8" fill="#0d0b14" stroke="#342d52" stroke-width="1.5"/>
-  <circle cx="116" cy="145" r="4" fill="#9a8cff"/>
-  <text x="128" y="149" fill="#e5e1f7" font-family="monospace" font-size="11.5" font-weight="700">JavaScript · Vite · Tailwind</text>
+  <text x="102" y="75" fill="#141414" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif" font-size="20.5" font-weight="900">ResuScan</text>
+  <text x="102" y="101" fill="#333333" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600">AI-ready resume scanner and ATS</text>
+  <text x="102" y="119" fill="#333333" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600">compatibility analyzer.</text>
+  <rect x="102" y="134" width="288" height="26" rx="8" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+  <circle cx="116" cy="147" r="4.5" fill="#4D96FF" stroke="#141414" stroke-width="1.5"/>
+  <text x="128" y="151" fill="#141414" font-family="monospace" font-size="11.5" font-weight="900">JavaScript · Vite · Tailwind</text>
 </svg>

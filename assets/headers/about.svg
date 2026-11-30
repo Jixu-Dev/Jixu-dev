@@ -1,35 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="68" viewBox="0 0 840 68" role="img" aria-label="Origin Story - Who is JIXU">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="72" viewBox="0 0 840 72" role="img" aria-label="Origin Story - Who is JIXU">
   <defs>
-    <linearGradient id="g-about" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#1b1630"/>
-      <stop offset="55%" stop-color="#251d42"/>
-      <stop offset="100%" stop-color="#171426"/>
-    </linearGradient>
     <pattern id="dots-about" width="12" height="12" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.1" fill="#9a8cff" fill-opacity="0.14"/>
+      <circle cx="2" cy="2" r="1.2" fill="#4D96FF" fill-opacity="0.16"/>
     </pattern>
     <style>
-      @keyframes floatStar { 0%, 100% { transform: translateY(0px) rotate(0deg); } 50% { transform: translateY(-3px) rotate(8deg); } }
-      @keyframes pulseDot { 0%, 100% { opacity: 0.65; } 50% { opacity: 1; } }
-      .star { animation: floatStar 3.2s ease-in-out infinite; transform-origin: 48px 34px; }
-      .dot { animation: pulseDot 2s ease-in-out infinite; }
+      @keyframes bounceStar { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-4px) rotate(12deg); } }
+      @keyframes blinkDot { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.75); opacity: 0.55; } }
+      .star { animation: bounceStar 2.2s ease-in-out infinite; transform-origin: 41px 31px; }
+      .dot { animation: blinkDot 1.6s ease-in-out infinite; transform-origin: 682px 31px; }
     </style>
   </defs>
-  <!-- Comic offset shadow -->
-  <rect x="10" y="10" width="822" height="50" rx="14" fill="#9a8cff"/>
-  <!-- Main comic card -->
-  <rect x="4" y="4" width="822" height="50" rx="14" fill="url(#g-about)" stroke="#09080f" stroke-width="3.5"/>
-  <rect x="4" y="4" width="822" height="50" rx="14" fill="url(#dots-about)"/>
-  <!-- Left cartoon badge -->
-  <rect x="18" y="13" width="44" height="32" rx="9" fill="#ffd166" stroke="#09080f" stroke-width="2.5"/>
+  <!-- Solid comic drop shadow -->
+  <rect x="10" y="10" width="822" height="54" rx="16" fill="#141414"/>
+  <!-- Main comic paper card -->
+  <rect x="4" y="4" width="822" height="54" rx="16" fill="#FFF8E7" stroke="#141414" stroke-width="3.5"/>
+  <rect x="4" y="4" width="822" height="54" rx="16" fill="url(#dots-about)"/>
+  <!-- Left animated comic star badge -->
+  <rect x="18" y="13" width="46" height="36" rx="10" fill="#FFD93D" stroke="#141414" stroke-width="2.8"/>
   <g class="star">
-    <path d="M40 19l2.8 5.8 6.4.9-4.6 4.5 1.1 6.4L40 33.6l-5.7 3 1.1-6.4-4.6-4.5 6.4-.9z" fill="#09080f"/>
+    <path d="M41 19l3.2 6.5 7.2 1-5.2 5 1.2 7.1-6.4-3.4-6.4 3.4 1.2-7.1-5.2-5 7.2-1z" fill="#FF6B6B" stroke="#141414" stroke-width="1.8" stroke-linejoin="round"/>
   </g>
   <!-- Title -->
-  <text x="76" y="36" fill="#f7f5ff" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="21" font-weight="900" letter-spacing="1.2">ORIGIN STORY</text>
-  <text x="242" y="35" fill="#9a8cff" font-family="monospace" font-size="14" font-weight="700" letter-spacing="1.5">//  WHO IS JIXU?</text>
-  <!-- Right comic pill -->
-  <rect x="668" y="16" width="142" height="26" rx="13" fill="#5ce1e6" stroke="#09080f" stroke-width="2.2"/>
-  <circle class="dot" cx="684" cy="29" r="4.5" fill="#09080f"/>
-  <text x="696" y="33" fill="#09080f" font-family="monospace" font-size="11.5" font-weight="900" letter-spacing="0.8">MUMBAI · LVL 99</text>
+  <text x="78" y="38" fill="#141414" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif" font-size="22" font-weight="900" letter-spacing="0.8">ORIGIN STORY</text>
+  <text x="256" y="37" fill="#4D96FF" font-family="monospace" font-size="14" font-weight="900" letter-spacing="1">// WHO IS JIXU?</text>
+  <!-- Right animated pill -->
+  <rect x="664" y="17" width="146" height="28" rx="14" fill="#6BCB77" stroke="#141414" stroke-width="2.5"/>
+  <circle class="dot" cx="682" cy="31" r="5" fill="#141414"/>
+  <text x="695" y="35" fill="#141414" font-family="monospace" font-size="11.5" font-weight="900">MUMBAI · LVL 99</text>
 </svg>

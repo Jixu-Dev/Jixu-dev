@@ -1,33 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="186" viewBox="0 0 420 186" role="img" aria-label="Emotion AI Product">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" role="img" aria-label="Emotion AI Product">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#1a162d"/>
-      <stop offset="100%" stop-color="#110f1d"/>
-    </linearGradient>
-    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.1" fill="#ff7edb" fill-opacity="0.12"/>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FF6B6B" fill-opacity="0.18"/>
     </pattern>
+    <style>@keyframes bobFace { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } } .anim { animation: bobFace 2s ease-in-out infinite; }</style>
   </defs>
-  <rect x="10" y="10" width="402" height="168" rx="18" fill="#ff7edb"/>
-  <rect x="4" y="4" width="402" height="168" rx="18" fill="url(#bg)" stroke="#09080f" stroke-width="3.5"/>
-  <rect x="4" y="4" width="402" height="168" rx="18" fill="url(#dots)"/>
-  <rect x="20" y="16" width="82" height="22" rx="11" fill="#5ce1e6" stroke="#09080f" stroke-width="2.2"/>
-  <text x="61" y="31" text-anchor="middle" fill="#09080f" font-family="monospace" font-size="11" font-weight="900">QUEST 02</text>
-  <rect x="312" y="16" width="78" height="22" rx="11" fill="#262040" stroke="#ff7edb" stroke-width="1.8"/>
-  <text x="351" y="31" text-anchor="middle" fill="#ff7edb" font-family="monospace" font-size="10.5" font-weight="800">OPEN ↗</text>
+  <rect x="10" y="10" width="402" height="172" rx="18" fill="#141414"/>
+  <rect x="4" y="4" width="402" height="172" rx="18" fill="#FFF8E7" stroke="#141414" stroke-width="3.5"/>
+  <rect x="4" y="4" width="402" height="172" rx="18" fill="url(#dots)"/>
+  <rect x="18" y="16" width="84" height="24" rx="12" fill="#6BCB77" stroke="#141414" stroke-width="2.4"/>
+  <text x="60" y="32" text-anchor="middle" fill="#141414" font-family="monospace" font-size="11" font-weight="900">QUEST 02</text>
+  <rect x="310" y="16" width="80" height="24" rx="12" fill="#FFFFFF" stroke="#141414" stroke-width="2.4"/>
+  <text x="350" y="32" text-anchor="middle" fill="#141414" font-family="monospace" font-size="10.5" font-weight="900">OPEN ↗</text>
   <g transform="translate(0, 12)">
     
-      <circle cx="53" cy="62" r="24" fill="#ff7edb" stroke="#09080f" stroke-width="3"/>
-      <circle cx="45" cy="57" r="3.5" fill="#09080f"/>
-      <circle cx="61" cy="57" r="3.5" fill="#09080f"/>
-      <path d="M43 68c3 5 17 5 20 0" fill="none" stroke="#09080f" stroke-width="3" stroke-linecap="round"/>
-      <path d="M25 48l6 3M75 48l6-3M53 31v6" stroke="#ffd166" stroke-width="3" stroke-linecap="round"/>
+      <g class="anim">
+        <circle cx="52" cy="62" r="24" fill="#FFD93D" stroke="#141414" stroke-width="3"/>
+        <circle cx="44" cy="57" r="3.5" fill="#141414"/>
+        <circle cx="60" cy="57" r="3.5" fill="#141414"/>
+        <path d="M42 68c3 5 17 5 20 0" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
+        <path d="M24 47l6 3M74 47l6-3M52 30v6" stroke="#FF6B6B" stroke-width="3" stroke-linecap="round"/>
+      </g>
     
   </g>
-  <text x="102" y="74" fill="#ffffff" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="21" font-weight="900">Emotion AI Product</text>
-  <text x="102" y="100" fill="#cfcbe0" font-family="'Segoe UI', Arial, sans-serif" font-size="13">AI-powered sentiment analysis with</text>
-  <text x="102" y="118" fill="#cfcbe0" font-family="'Segoe UI', Arial, sans-serif" font-size="13">Python ML & TypeScript UI.</text>
-  <rect x="102" y="132" width="286" height="26" rx="8" fill="#0d0b14" stroke="#342d52" stroke-width="1.5"/>
-  <circle cx="116" cy="145" r="4" fill="#ff7edb"/>
-  <text x="128" y="149" fill="#e5e1f7" font-family="monospace" font-size="11.5" font-weight="700">Python · ML · TypeScript</text>
+  <text x="102" y="75" fill="#141414" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif" font-size="20.5" font-weight="900">Emotion AI Product</text>
+  <text x="102" y="101" fill="#333333" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600">AI-powered sentiment analysis with</text>
+  <text x="102" y="119" fill="#333333" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600">Python ML & TypeScript UI.</text>
+  <rect x="102" y="134" width="288" height="26" rx="8" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+  <circle cx="116" cy="147" r="4.5" fill="#FF6B6B" stroke="#141414" stroke-width="1.5"/>
+  <text x="128" y="151" fill="#141414" font-family="monospace" font-size="11.5" font-weight="900">Python · ML · TypeScript</text>
 </svg>

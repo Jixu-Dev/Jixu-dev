@@ -1,63 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="214" viewBox="0 0 840 214" role="img" aria-label="JIXU Character Sheet and Origin Story">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="224" viewBox="0 0 840 224" role="img" aria-label="JIXU Character Sheet and Origin Story">
   <defs>
-    <linearGradient id="cs-bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#19152b"/>
-      <stop offset="100%" stop-color="#100e1c"/>
-    </linearGradient>
-    <pattern id="cs-dots" width="14" height="14" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.1" fill="#9a8cff" fill-opacity="0.12"/>
+    <pattern id="cs-dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#4D96FF" fill-opacity="0.14"/>
     </pattern>
     <style>
-      @keyframes pulseBar { 0%, 100% { opacity: 0.9; } 50% { opacity: 1; } }
-      .bar { animation: pulseBar 2.8s ease-in-out infinite; }
+      @keyframes pulseBar { 0%, 100% { transform: scaleX(1); } 50% { transform: scaleX(0.96); } }
+      @keyframes floatSpark { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-4px) rotate(12deg); } }
+      .bar1 { animation: pulseBar 2.2s ease-in-out infinite; transform-origin: 506px 64px; }
+      .bar2 { animation: pulseBar 2.6s ease-in-out infinite; transform-origin: 506px 100px; }
+      .bar3 { animation: pulseBar 2.4s ease-in-out infinite; transform-origin: 506px 136px; }
+      .bar4 { animation: pulseBar 2.0s ease-in-out infinite; transform-origin: 506px 172px; }
+      .spark { animation: floatSpark 2.5s ease-in-out infinite; transform-origin: 446px 46px; }
     </style>
   </defs>
-  <!-- Offset comic shadow -->
-  <rect x="10" y="10" width="822" height="196" rx="18" fill="#5ce1e6"/>
-  <!-- Main panel -->
-  <rect x="4" y="4" width="822" height="196" rx="18" fill="url(#cs-bg)" stroke="#09080f" stroke-width="3.5"/>
-  <rect x="4" y="4" width="822" height="196" rx="18" fill="url(#cs-dots)"/>
+  <!-- Solid comic drop shadow -->
+  <rect x="10" y="10" width="822" height="206" rx="20" fill="#141414"/>
+  <!-- Main comic paper card -->
+  <rect x="4" y="4" width="822" height="206" rx="20" fill="#FFF8E7" stroke="#141414" stroke-width="3.5"/>
+  <rect x="4" y="4" width="822" height="206" rx="20" fill="url(#cs-dots)"/>
 
   <!-- Left: Comic Speech Bubble Bio -->
-  <rect x="24" y="22" width="446" height="160" rx="16" fill="#211b3a" stroke="#9a8cff" stroke-width="2.5"/>
-  <rect x="38" y="12" width="154" height="22" rx="11" fill="#ffd166" stroke="#09080f" stroke-width="2.2"/>
-  <text x="115" y="27" text-anchor="middle" fill="#09080f" font-family="monospace" font-size="11" font-weight="900">PLAYER BIO // JIXU</text>
+  <rect x="24" y="26" width="446" height="164" rx="16" fill="#FFFFFF" stroke="#141414" stroke-width="3"/>
+  <rect x="38" y="13" width="166" height="24" rx="12" fill="#FFD93D" stroke="#141414" stroke-width="2.5"/>
+  <text x="121" y="29" text-anchor="middle" fill="#141414" font-family="monospace" font-size="11.5" font-weight="900">PLAYER BIO // JIXU</text>
+  <g class="spark">
+    <path d="M446 38l2.5 5 5.5.8-4 3.9.9 5.5-4.9-2.6-4.9 2.6.9-5.5-4-3.9 5.5-.8z" fill="#FFD93D" stroke="#141414" stroke-width="1.6"/>
+  </g>
 
-  <text x="42" y="56" fill="#ffffff" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="16" font-weight="800">Hey! I'm Rohit Gowda — crafting digital</text>
-  <text x="42" y="78" fill="#ffffff" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="16" font-weight="800">experiences that feel sharp, fast &amp; alive.</text>
+  <text x="42" y="62" fill="#141414" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif" font-size="16.5" font-weight="900">Hey! I'm Rohit Gowda — building playful,</text>
+  <text x="42" y="84" fill="#141414" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif" font-size="16.5" font-weight="900">purposeful apps that feel alive!</text>
 
-  <text x="42" y="108" fill="#cfcbe0" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">I blend interface design with full-stack engineering,</text>
-  <text x="42" y="128" fill="#cfcbe0" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">APIs, and AI/data tooling — learning by shipping</text>
-  <text x="42" y="148" fill="#cfcbe0" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">real products and sweating the tiny UX details.</text>
+  <text x="42" y="114" fill="#333333" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600">I blend crisp interface craft with full-stack engineering,</text>
+  <text x="42" y="134" fill="#333333" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600">REST APIs, and AI/data tooling — learning by shipping</text>
+  <text x="42" y="154" fill="#333333" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600">real projects and obsessing over tiny UX details.</text>
 
-  <text x="42" y="170" fill="#5ce1e6" font-family="monospace" font-size="11.5" font-weight="700">⚡ MOTTO: Thoughtful design meets purposeful code.</text>
+  <rect x="40" y="164" width="412" height="20" rx="6" fill="#E8F4FF" stroke="#4D96FF" stroke-width="1.5"/>
+  <text x="50" y="178" fill="#141414" font-family="monospace" font-size="11" font-weight="900">⚡ MOTTO: Thoughtful design meets purposeful code.</text>
 
   <!-- Right: Cartoon RPG Stats -->
-  <rect x="490" y="22" width="316" height="160" rx="16" fill="#141122" stroke="#5ce1e6" stroke-width="2.5"/>
-  <rect x="504" y="12" width="136" height="22" rx="11" fill="#ff7edb" stroke="#09080f" stroke-width="2.2"/>
-  <text x="572" y="27" text-anchor="middle" fill="#09080f" font-family="monospace" font-size="11" font-weight="900">SKILL METERS</text>
+  <rect x="488" y="26" width="318" height="164" rx="16" fill="#FFFFFF" stroke="#141414" stroke-width="3"/>
+  <rect x="502" y="13" width="144" height="24" rx="12" fill="#FF6B6B" stroke="#141414" stroke-width="2.5"/>
+  <text x="574" y="29" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11.5" font-weight="900">POWER METERS</text>
 
   <!-- Stat 1 -->
-  <text x="510" y="54" fill="#f7f5ff" font-family="monospace" font-size="12" font-weight="800">UI / UX CRAFT</text>
-  <text x="786" y="54" text-anchor="end" fill="#ffd166" font-family="monospace" font-size="12" font-weight="800">95%</text>
-  <rect x="510" y="60" width="276" height="12" rx="6" fill="#262040" stroke="#09080f" stroke-width="1.5"/>
-  <rect class="bar" x="510" y="60" width="262" height="12" rx="6" fill="#ffd166"/>
+  <text x="506" y="56" fill="#141414" font-family="monospace" font-size="12" font-weight="900">UI / UX CRAFT</text>
+  <text x="786" y="56" text-anchor="end" fill="#D97706" font-family="monospace" font-size="12" font-weight="900">95%</text>
+  <rect x="506" y="62" width="280" height="13" rx="6.5" fill="#EFE8D8" stroke="#141414" stroke-width="2"/>
+  <rect class="bar1" x="506" y="62" width="266" height="13" rx="6.5" fill="#FFD93D" stroke="#141414" stroke-width="2"/>
 
   <!-- Stat 2 -->
-  <text x="510" y="90" fill="#f7f5ff" font-family="monospace" font-size="12" font-weight="800">FRONTEND &amp; REACT</text>
-  <text x="786" y="90" text-anchor="end" fill="#5ce1e6" font-family="monospace" font-size="12" font-weight="800">94%</text>
-  <rect x="510" y="96" width="276" height="12" rx="6" fill="#262040" stroke="#09080f" stroke-width="1.5"/>
-  <rect class="bar" x="510" y="96" width="259" height="12" rx="6" fill="#5ce1e6"/>
+  <text x="506" y="92" fill="#141414" font-family="monospace" font-size="12" font-weight="900">FRONTEND &amp; REACT</text>
+  <text x="786" y="92" text-anchor="end" fill="#2563EB" font-family="monospace" font-size="12" font-weight="900">94%</text>
+  <rect x="506" y="98" width="280" height="13" rx="6.5" fill="#EFE8D8" stroke="#141414" stroke-width="2"/>
+  <rect class="bar2" x="506" y="98" width="262" height="13" rx="6.5" fill="#4D96FF" stroke="#141414" stroke-width="2"/>
 
   <!-- Stat 3 -->
-  <text x="510" y="126" fill="#f7f5ff" font-family="monospace" font-size="12" font-weight="800">APIs &amp; BACKEND</text>
-  <text x="786" y="126" text-anchor="end" fill="#9a8cff" font-family="monospace" font-size="12" font-weight="800">88%</text>
-  <rect x="510" y="132" width="276" height="12" rx="6" fill="#262040" stroke="#09080f" stroke-width="1.5"/>
-  <rect class="bar" x="510" y="132" width="243" height="12" rx="6" fill="#9a8cff"/>
+  <text x="506" y="128" fill="#141414" font-family="monospace" font-size="12" font-weight="900">APIs &amp; BACKEND</text>
+  <text x="786" y="128" text-anchor="end" fill="#15803D" font-family="monospace" font-size="12" font-weight="900">88%</text>
+  <rect x="506" y="134" width="280" height="13" rx="6.5" fill="#EFE8D8" stroke="#141414" stroke-width="2"/>
+  <rect class="bar3" x="506" y="134" width="246" height="13" rx="6.5" fill="#6BCB77" stroke="#141414" stroke-width="2"/>
 
   <!-- Stat 4 -->
-  <text x="510" y="162" fill="#f7f5ff" font-family="monospace" font-size="12" font-weight="800">AI, DATA &amp; CURIOSITY</text>
-  <text x="786" y="162" text-anchor="end" fill="#ff7edb" font-family="monospace" font-size="12" font-weight="800">100%</text>
-  <rect x="510" y="168" width="276" height="10" rx="5" fill="#262040" stroke="#09080f" stroke-width="1.5"/>
-  <rect class="bar" x="510" y="168" width="276" height="10" rx="5" fill="#ff7edb"/>
+  <text x="506" y="164" fill="#141414" font-family="monospace" font-size="12" font-weight="900">AI, DATA &amp; CURIOSITY</text>
+  <text x="786" y="164" text-anchor="end" fill="#DC2626" font-family="monospace" font-size="12" font-weight="900">100%</text>
+  <rect x="506" y="170" width="280" height="12" rx="6" fill="#EFE8D8" stroke="#141414" stroke-width="2"/>
+  <rect class="bar4" x="506" y="170" width="280" height="12" rx="6" fill="#FF6B6B" stroke="#141414" stroke-width="2"/>
 </svg>

@@ -1,21 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="68" viewBox="0 0 840 68" role="img" aria-label="The Toolkit - Power Ups">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="72" viewBox="0 0 840 72" role="img" aria-label="The Toolkit - Power Ups">
   <defs>
-    <linearGradient id="g-toolkit" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#171b2e"/>
-      <stop offset="55%" stop-color="#1e2240"/>
-      <stop offset="100%" stop-color="#151424"/>
-    </linearGradient>
     <pattern id="dots-toolkit" width="12" height="12" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.1" fill="#5ce1e6" fill-opacity="0.14"/>
+      <circle cx="2" cy="2" r="1.2" fill="#6BCB77" fill-opacity="0.18"/>
     </pattern>
+    <style>
+      @keyframes spinGear { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      .gear { animation: spinGear 7s linear infinite; transform-origin: 41px 31px; }
+    </style>
   </defs>
-  <rect x="10" y="10" width="822" height="50" rx="14" fill="#5ce1e6"/>
-  <rect x="4" y="4" width="822" height="50" rx="14" fill="url(#g-toolkit)" stroke="#09080f" stroke-width="3.5"/>
-  <rect x="4" y="4" width="822" height="50" rx="14" fill="url(#dots-toolkit)"/>
-  <rect x="18" y="13" width="44" height="32" rx="9" fill="#ff7edb" stroke="#09080f" stroke-width="2.5"/>
-  <path d="M31 25l-5 4 5 4M49 25l5 4-5 4M42 22l-4 14" fill="none" stroke="#09080f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="76" y="36" fill="#f7f5ff" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="21" font-weight="900" letter-spacing="1.2">THE TOOLKIT</text>
-  <text x="234" y="35" fill="#5ce1e6" font-family="monospace" font-size="14" font-weight="700" letter-spacing="1.5">//  WEAPONS &amp; POWER-UPS</text>
-  <rect x="676" y="16" width="134" height="26" rx="13" fill="#9a8cff" stroke="#09080f" stroke-width="2.2"/>
-  <text x="691" y="33" fill="#09080f" font-family="monospace" font-size="11.5" font-weight="900" letter-spacing="0.8">FULL-STACK + AI</text>
+  <rect x="10" y="10" width="822" height="54" rx="16" fill="#141414"/>
+  <rect x="4" y="4" width="822" height="54" rx="16" fill="#FFF8E7" stroke="#141414" stroke-width="3.5"/>
+  <rect x="4" y="4" width="822" height="54" rx="16" fill="url(#dots-toolkit)"/>
+  <rect x="18" y="13" width="46" height="36" rx="10" fill="#4D96FF" stroke="#141414" stroke-width="2.8"/>
+  <g class="gear">
+    <circle cx="41" cy="31" r="8" fill="#FFD93D" stroke="#141414" stroke-width="2.2"/>
+    <path d="M41 19v4M41 39v4M29 31h4M49 31h4M32.5 22.5l2.8 2.8M46.7 36.7l2.8 2.8M49.5 22.5l-2.8 2.8M35.3 36.7l-2.8 2.8" stroke="#141414" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="41" cy="31" r="3" fill="#141414"/>
+  </g>
+  <text x="78" y="38" fill="#141414" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif" font-size="22" font-weight="900" letter-spacing="0.8">THE TOOLKIT</text>
+  <text x="242" y="37" fill="#2B7A3D" font-family="monospace" font-size="14" font-weight="900" letter-spacing="1">// WEAPONS &amp; POWER-UPS</text>
+  <rect x="676" y="17" width="134" height="28" rx="14" fill="#4D96FF" stroke="#141414" stroke-width="2.5"/>
+  <text x="692" y="35" fill="#FFFFFF" font-family="monospace" font-size="11.5" font-weight="900">FULL-STACK + AI</text>
 </svg>

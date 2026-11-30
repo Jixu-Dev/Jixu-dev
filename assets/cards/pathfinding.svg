@@ -1,32 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="186" viewBox="0 0 420 186" role="img" aria-label="Pathfinding Visualizer">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" role="img" aria-label="Pathfinding Visualizer">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#1a162d"/>
-      <stop offset="100%" stop-color="#110f1d"/>
-    </linearGradient>
-    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.1" fill="#ffd166" fill-opacity="0.12"/>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#FFD93D" fill-opacity="0.18"/>
     </pattern>
+    <style>@keyframes ping { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.25); } } .anim { animation: ping 1.5s ease-in-out infinite; transform-origin: 72px 48px; }</style>
   </defs>
-  <rect x="10" y="10" width="402" height="168" rx="18" fill="#ffd166"/>
-  <rect x="4" y="4" width="402" height="168" rx="18" fill="url(#bg)" stroke="#09080f" stroke-width="3.5"/>
-  <rect x="4" y="4" width="402" height="168" rx="18" fill="url(#dots)"/>
-  <rect x="20" y="16" width="82" height="22" rx="11" fill="#9a8cff" stroke="#09080f" stroke-width="2.2"/>
-  <text x="61" y="31" text-anchor="middle" fill="#09080f" font-family="monospace" font-size="11" font-weight="900">QUEST 04</text>
-  <rect x="312" y="16" width="78" height="22" rx="11" fill="#262040" stroke="#ffd166" stroke-width="1.8"/>
-  <text x="351" y="31" text-anchor="middle" fill="#ffd166" font-family="monospace" font-size="10.5" font-weight="800">OPEN ↗</text>
+  <rect x="10" y="10" width="402" height="172" rx="18" fill="#141414"/>
+  <rect x="4" y="4" width="402" height="172" rx="18" fill="#FFF8E7" stroke="#141414" stroke-width="3.5"/>
+  <rect x="4" y="4" width="402" height="172" rx="18" fill="url(#dots)"/>
+  <rect x="18" y="16" width="84" height="24" rx="12" fill="#FF6B6B" stroke="#141414" stroke-width="2.4"/>
+  <text x="60" y="32" text-anchor="middle" fill="#FFFFFF" font-family="monospace" font-size="11" font-weight="900">QUEST 04</text>
+  <rect x="310" y="16" width="80" height="24" rx="12" fill="#FFFFFF" stroke="#141414" stroke-width="2.4"/>
+  <text x="350" y="32" text-anchor="middle" fill="#141414" font-family="monospace" font-size="10.5" font-weight="900">OPEN ↗</text>
   <g transform="translate(0, 12)">
     
-      <rect x="24" y="40" width="58" height="46" rx="10" fill="#231c42" stroke="#09080f" stroke-width="3"/>
-      <path d="M33 76 L33 56 L53 56 L53 48 L72 48" fill="none" stroke="#5ce1e6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="33" cy="76" r="5" fill="#ffd166" stroke="#09080f" stroke-width="2"/>
-      <circle cx="72" cy="48" r="5" fill="#ff7edb" stroke="#09080f" stroke-width="2"/>
+      <rect x="22" y="40" width="60" height="46" rx="10" fill="#FFFFFF" stroke="#141414" stroke-width="3"/>
+      <path d="M32 76 L32 56 L52 56 L52 48 L72 48" fill="none" stroke="#4D96FF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="32" cy="76" r="5.5" fill="#FFD93D" stroke="#141414" stroke-width="2.2"/>
+      <circle class="anim" cx="72" cy="48" r="5.5" fill="#FF6B6B" stroke="#141414" stroke-width="2.2"/>
     
   </g>
-  <text x="102" y="74" fill="#ffffff" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="21" font-weight="900">Pathfinding Visualizer</text>
-  <text x="102" y="100" fill="#cfcbe0" font-family="'Segoe UI', Arial, sans-serif" font-size="13">Interactive Dijkstra's algorithm</text>
-  <text x="102" y="118" fill="#cfcbe0" font-family="'Segoe UI', Arial, sans-serif" font-size="13">with maze generation & animations.</text>
-  <rect x="102" y="132" width="286" height="26" rx="8" fill="#0d0b14" stroke="#342d52" stroke-width="1.5"/>
-  <circle cx="116" cy="145" r="4" fill="#ffd166"/>
-  <text x="128" y="149" fill="#e5e1f7" font-family="monospace" font-size="11.5" font-weight="700">JavaScript · Algorithms · CSS</text>
+  <text x="102" y="75" fill="#141414" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif" font-size="20.5" font-weight="900">Pathfinding Visualizer</text>
+  <text x="102" y="101" fill="#333333" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600">Interactive Dijkstra's algorithm</text>
+  <text x="102" y="119" fill="#333333" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600">with maze generation & animations.</text>
+  <rect x="102" y="134" width="288" height="26" rx="8" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
+  <circle cx="116" cy="147" r="4.5" fill="#FFD93D" stroke="#141414" stroke-width="1.5"/>
+  <text x="128" y="151" fill="#141414" font-family="monospace" font-size="11.5" font-weight="900">JavaScript · Algorithms · CSS</text>
 </svg>
