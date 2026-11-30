@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="320" viewBox="0 0 840 320" role="img" aria-label="Rohit Gowda - Fresher Developer and Designer Overview">
+  <defs>
+    <style>
+      @keyframes pulseLive { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.38); opacity: 0.45; } }
+      @keyframes floatBuddy { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+      @keyframes waveHand { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-16deg); } }
+      @keyframes slideDot { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(210px); } }
+      @keyframes orbitDot { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+      @keyframes beamLarge { from { stroke-dashoffset: 1560; } to { stroke-dashoffset: 0; } }
+      @keyframes beamSmall { from { stroke-dashoffset: 840; } to { stroke-dashoffset: 0; } }
+      .live-ring { animation: pulseLive 2s ease-in-out infinite; transform-origin: 534px 40px; }
+      .buddy { animation: floatBuddy 3s ease-in-out infinite; }
+      .hand { animation: waveHand 1.4s ease-in-out infinite; transform-origin: 432px 245px; }
+      .slider { animation: slideDot 4.2s ease-in-out infinite; }
+      .orb1 { animation: orbitDot 2.2s ease-in-out infinite; }
+      .orb2 { animation: orbitDot 2.2s ease-in-out 0.4s infinite; }
+      .orb3 { animation: orbitDot 2.2s ease-in-out 0.8s infinite; }
+      .b-lg { animation: beamLarge 5.5s linear infinite; }
+      .b-sm { animation: beamSmall 4.2s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- TILE 1: Left Fresher Bio + Animated Cartoon Mascot -->
+  <rect x="8" y="8" width="484" height="304" rx="22" fill="#181920" stroke="#2B2D3A" stroke-width="1.5"/>
+  <rect class="b-lg" x="8" y="8" width="484" height="304" rx="22" fill="none" stroke="#FF6B4A" stroke-width="2" stroke-dasharray="120 1440" stroke-linecap="round"/>
+
+  <rect x="34" y="34" width="44" height="5" rx="2.5" fill="#FF6B4A"/>
+  <text x="34" y="64" fill="#9CA3AF" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.8">ASPIRING DEVELOPER &amp; DESIGNER · MUMBAI</text>
+  <text x="34" y="102" fill="#F7F2E8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5">Rohit Gowda</text>
+  <text x="208" y="102" fill="#FFC845" font-family="'Segoe UI', -apple-system, sans-serif" font-size="28" font-weight="800">.</text>
+
+  <text x="34" y="140" fill="#D1D5DB" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14.5">I'm a curious fresher passionate about building</text>
+  <text x="34" y="162" fill="#D1D5DB" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14.5">clean web interfaces, backend APIs, and data</text>
+  <text x="34" y="184" fill="#D1D5DB" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14.5">projects — learning fast by shipping real code.</text>
+
+  <!-- Minimalist Pill Tags -->
+  <rect x="34" y="218" width="114" height="30" rx="15" fill="#22242E" stroke="#323544" stroke-width="1.2"/>
+  <circle cx="51" cy="233" r="4" fill="#FF6B4A"/>
+  <text x="63" y="237" fill="#F7F2E8" font-family="monospace" font-size="11" font-weight="700">WEB DEV</text>
+
+  <rect x="158" y="218" width="108" height="30" rx="15" fill="#22242E" stroke="#323544" stroke-width="1.2"/>
+  <circle cx="175" cy="233" r="4" fill="#4C9AFF"/>
+  <text x="187" y="237" fill="#F7F2E8" font-family="monospace" font-size="11" font-weight="700">UI / UX</text>
+
+  <rect x="34" y="258" width="166" height="30" rx="15" fill="#22242E" stroke="#323544" stroke-width="1.2"/>
+  <circle cx="51" cy="273" r="4" fill="#FFC845"/>
+  <text x="63" y="277" fill="#F7F2E8" font-family="monospace" font-size="11" font-weight="700">DATA &amp; ANALYTICS</text>
+
+  <!-- Charming Minimalist Cartoon Robot Mascot -->
+  <g class="buddy">
+    <circle cx="408" cy="242" r="42" fill="#22242E"/>
+    <line x1="408" y1="202" x2="408" y2="212" stroke="#FFC845" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="408" cy="199" r="4" fill="#FF6B4A"/>
+    <rect x="382" y="212" width="52" height="40" rx="14" fill="#F7F2E8" stroke="#111218" stroke-width="2.5"/>
+    <rect x="390" y="221" width="36" height="20" rx="7" fill="#181920"/>
+    <circle cx="401" cy="230" r="3" fill="#FFC845"/>
+    <circle cx="415" cy="230" r="3" fill="#FFC845"/>
+    <path d="M403 235c2 2.5 8 2.5 10 0" fill="none" stroke="#3ECF8E" stroke-width="2" stroke-linecap="round"/>
+    <rect x="392" y="254" width="32" height="16" rx="7" fill="#FF6B4A" stroke="#111218" stroke-width="2.5"/>
+    <g class="hand">
+      <path d="M434 244 L448 232" stroke="#F7F2E8" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="449" cy="231" r="4" fill="#FFC845"/>
+    </g>
+  </g>
+
+  <!-- TILE 2: Top Right - Open to Opportunities -->
+  <rect x="508" y="8" width="324" height="92" rx="20" fill="#181920" stroke="#2B2D3A" stroke-width="1.5"/>
+  <rect class="b-sm" x="508" y="8" width="324" height="92" rx="20" fill="none" stroke="#3ECF8E" stroke-width="2" stroke-dasharray="95 745" stroke-linecap="round"/>
+  <circle class="live-ring" cx="534" cy="40" r="7" fill="#3ECF8E" fill-opacity="0.3"/>
+  <circle cx="534" cy="40" r="4.5" fill="#3ECF8E"/>
+  <text x="550" y="44" fill="#3ECF8E" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.4">OPEN TO OPPORTUNITIES</text>
+  <text x="530" y="74" fill="#F7F2E8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="15.5" font-weight="700">Internships · Entry-Level · Collabs</text>
+
+  <!-- TILE 3: Mid Right - Growth Mindset -->
+  <rect x="508" y="114" width="324" height="92" rx="20" fill="#181920" stroke="#2B2D3A" stroke-width="1.5"/>
+  <rect class="b-sm" x="508" y="114" width="324" height="92" rx="20" fill="none" stroke="#FFC845" stroke-width="2" stroke-dasharray="95 745" stroke-linecap="round" style="animation-delay: -1.4s;"/>
+  <text x="530" y="144" fill="#9CA3AF" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.4">HOW I LEARN &amp; BUILD</text>
+  <text x="530" y="170" fill="#F7F2E8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="14.5" font-weight="700">Learn  →  Build  →  Test  →  Improve</text>
+  <rect x="530" y="184" width="276" height="4" rx="2" fill="#262834"/>
+  <rect class="slider" x="530" y="183" width="66" height="6" rx="3" fill="#FFC845"/>
+
+  <!-- TILE 4: Bottom Right - Core Focus -->
+  <rect x="508" y="220" width="324" height="92" rx="20" fill="#181920" stroke="#2B2D3A" stroke-width="1.5"/>
+  <rect class="b-sm" x="508" y="220" width="324" height="92" rx="20" fill="none" stroke="#4C9AFF" stroke-width="2" stroke-dasharray="95 745" stroke-linecap="round" style="animation-delay: -2.8s;"/>
+  <text x="530" y="250" fill="#9CA3AF" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.4">CORE FOCUS</text>
+  <circle class="orb1" cx="766" cy="246" r="4" fill="#4C9AFF"/>
+  <circle class="orb2" cx="782" cy="246" r="4" fill="#FF6B4A"/>
+  <circle class="orb3" cx="798" cy="246" r="4" fill="#FFC845"/>
+  <text x="530" y="282" fill="#F7F2E8" font-family="monospace" font-size="13" font-weight="700">Java · JS · Python · SQL · UI/UX</text>
+</svg>

@@ -23,7 +23,7 @@
 <br/>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/bento-studio.svg" alt="JIXU Bento Studio Overview with animated robot mascot and live status" width="100%" />
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/showcase/bento-studio-v2.svg" alt="Rohit Gowda - Fresher Developer and Designer Overview" width="100%" />
 </p>
 
 <br/>
