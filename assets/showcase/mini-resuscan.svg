@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="220" viewBox="0 0 272 220" role="img" aria-label="ResuScan">
+  <defs>
+    <style>
+      @keyframes scanB { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(52px); } }
+      .sb { animation: scanB 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="4" y="4" width="264" height="212" rx="20" fill="#181920" stroke="#2B2D3A" stroke-width="1.5"/>
+  <rect x="12" y="12" width="248" height="104" rx="14" fill="#241C23"/>
+  <rect x="42" y="24" width="96" height="80" rx="7" fill="#F7F2E8"/>
+  <rect x="54" y="34" width="40" height="6" rx="3" fill="#FF6B4A"/>
+  <rect x="54" y="48" width="72" height="4.5" rx="2" fill="#181920"/>
+  <rect x="54" y="59" width="60" height="4.5" rx="2" fill="#6B7280"/>
+  <rect x="54" y="70" width="66" height="4.5" rx="2" fill="#6B7280"/>
+  <rect x="54" y="81" width="48" height="4.5" rx="2" fill="#4C9AFF"/>
+  <rect class="sb" x="36" y="32" width="108" height="3.5" rx="1.7" fill="#3ECF8E"/>
+  <rect x="156" y="38" width="78" height="52" rx="10" fill="#14151B" stroke="#3ECF8E" stroke-width="1.5"/>
+  <text x="195" y="62" text-anchor="middle" fill="#3ECF8E" font-family="monospace" font-size="15" font-weight="800">98%</text>
+  <text x="195" y="78" text-anchor="middle" fill="#9CA3AF" font-family="monospace" font-size="9" font-weight="700">ATS</text>
+  <text x="20" y="144" fill="#FF6B4A" font-family="monospace" font-size="10" font-weight="800">VITE · TAILWIND</text>
+  <text x="252" y="144" text-anchor="end" fill="#6B7280" font-family="monospace" font-size="12">↗</text>
+  <text x="20" y="172" fill="#F7F2E8" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="800">ResuScan</text>
+  <text x="20" y="194" fill="#9CA3AF" font-family="'Segoe UI', sans-serif" font-size="12">AI-ready ATS resume analyzer.</text>
+</svg>

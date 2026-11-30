@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="272" height="220" viewBox="0 0 272 220" role="img" aria-label="Pathfinding Visualizer">
+  <defs>
+    <style>
+      @keyframes drawP { 0% { stroke-dashoffset: 180; } 60%, 100% { stroke-dashoffset: 0; } }
+      .p { stroke-dasharray: 180; animation: drawP 3s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="4" y="4" width="264" height="212" rx="20" fill="#181920" stroke="#2B2D3A" stroke-width="1.5"/>
+  <rect x="12" y="12" width="248" height="104" rx="14" fill="#17231E"/>
+  <g fill="#22292F">
+    <rect x="34" y="26" width="22" height="22" rx="5"/><rect x="64" y="26" width="22" height="22" rx="5"/><rect x="94" y="26" width="22" height="22" rx="5" fill="#323B46"/><rect x="124" y="26" width="22" height="22" rx="5"/><rect x="154" y="26" width="22" height="22" rx="5"/><rect x="184" y="26" width="22" height="22" rx="5"/><rect x="214" y="26" width="22" height="22" rx="5"/>
+    <rect x="34" y="54" width="22" height="22" rx="5"/><rect x="64" y="54" width="22" height="22" rx="5" fill="#323B46"/><rect x="94" y="54" width="22" height="22" rx="5"/><rect x="124" y="54" width="22" height="22" rx="5"/><rect x="154" y="54" width="22" height="22" rx="5" fill="#323B46"/><rect x="184" y="54" width="22" height="22" rx="5"/><rect x="214" y="54" width="22" height="22" rx="5"/>
+    <rect x="34" y="82" width="22" height="22" rx="5"/><rect x="64" y="82" width="22" height="22" rx="5"/><rect x="94" y="82" width="22" height="22" rx="5"/><rect x="124" y="82" width="22" height="22" rx="5" fill="#323B46"/><rect x="154" y="82" width="22" height="22" rx="5"/><rect x="184" y="82" width="22" height="22" rx="5"/><rect x="214" y="82" width="22" height="22" rx="5"/>
+  </g>
+  <path class="p" d="M45 93 L105 93 L105 65 L135 65 L135 37 L195 37 L225 37" fill="none" stroke="#3ECF8E" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="45" cy="93" r="6" fill="#FFC845"/>
+  <circle cx="225" cy="37" r="6" fill="#FF6B4A"/>
+  <text x="20" y="144" fill="#3ECF8E" font-family="monospace" font-size="10" font-weight="800">ALGORITHMS · JS</text>
+  <text x="252" y="144" text-anchor="end" fill="#6B7280" font-family="monospace" font-size="12">↗</text>
+  <text x="20" y="172" fill="#F7F2E8" font-family="'Segoe UI', sans-serif" font-size="17" font-weight="800">Pathfinding Visualizer</text>
+  <text x="20" y="194" fill="#9CA3AF" font-family="'Segoe UI', sans-serif" font-size="12">Dijkstra &amp; animated mazes.</text>
+</svg>

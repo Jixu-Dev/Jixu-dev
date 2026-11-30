@@ -32,40 +32,42 @@
   <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/headers/sec-work.svg" alt="01 Selected Work" width="100%" />
 </p>
 
+<p align="center">
+  <a href="https://github.com/Jixu-Dev/jixu-entertainments">
+    <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/showcase/flagship-entertainments.svg" alt="Jixu Entertainments Flagship Project" width="100%" />
+  </a>
+</p>
+
 <table align="center" width="100%">
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/Jixu-Dev/jixu-entertainments">
-        <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/cards/entertainments.svg" alt="Jixu Entertainments" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
       <a href="https://github.com/Jixu-Dev/emotion-ai-product">
-        <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/cards/emotion-ai.svg" alt="Emotion AI Product" width="100%" />
+        <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/showcase/feat-emotion-ai.svg" alt="Emotion AI Product" width="100%" />
       </a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" align="center">
       <a href="https://github.com/Jixu-Dev/JixuAnalyzer">
-        <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/cards/jixuanalyzer.svg" alt="JixuAnalyzer" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Jixu-Dev/Pathfinding-Algorithm-Visualizer">
-        <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/cards/pathfinding.svg" alt="Pathfinding Visualizer" width="100%" />
+        <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/showcase/feat-jixuanalyzer.svg" alt="JixuAnalyzer" width="100%" />
       </a>
     </td>
   </tr>
+</table>
+
+<table align="center" width="100%">
   <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Jixu-Dev/ResuScan">
-        <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/cards/resuscan.svg" alt="ResuScan" width="100%" />
+    <td width="33.3%" align="center">
+      <a href="https://github.com/Jixu-Dev/Pathfinding-Algorithm-Visualizer">
+        <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/showcase/mini-pathfinding.svg" alt="Pathfinding Visualizer" width="100%" />
       </a>
     </td>
-    <td width="50%" align="center">
+    <td width="33.3%" align="center">
+      <a href="https://github.com/Jixu-Dev/ResuScan">
+        <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/showcase/mini-resuscan.svg" alt="ResuScan" width="100%" />
+      </a>
+    </td>
+    <td width="33.3%" align="center">
       <a href="https://github.com/Jixu-Dev/task-manager-api">
-        <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/cards/task-manager-api.svg" alt="Task Manager API" width="100%" />
+        <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/showcase/mini-taskapi.svg" alt="Task Manager API" width="100%" />
       </a>
     </td>
   </tr>
