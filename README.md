@@ -80,7 +80,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,nodejs,express,mongodb,python,git,github,figma&perline=6" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Node.js, Express, MongoDB, Python, Git, GitHub, Figma" />
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/showcase/craft-stack.svg" alt="Java, JavaScript, Python, HTML5, CSS3, Frontend, Backend, DBMS, MySQL, MongoDB, Git, GitHub, DevOps, Cloud Computing, Power BI, Data Analysis, Data Cleaning, UI/UX Design, Graphic Design, MS Word, MS Office, MS Excel, Computer Troubleshooting" width="100%" />
 </p>
 
 <br/>
