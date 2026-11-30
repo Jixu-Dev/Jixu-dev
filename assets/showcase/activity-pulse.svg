@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="184" viewBox="0 0 840 184" role="img" aria-label="Activity Pulse - GitHub Telemetry">
+  <defs>
+    <style>
+      @keyframes pulseDot { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.4); opacity: 0.45; } }
+      @keyframes ecg { 0% { stroke-dashoffset: 240; } 100% { stroke-dashoffset: 0; } }
+      @keyframes beam1 { from { stroke-dashoffset: 840; } to { stroke-dashoffset: 0; } }
+      @keyframes barBob { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.65); } }
+      .pdot { animation: pulseDot 1.8s ease-in-out infinite; transform-origin: 36px 36px; }
+      .ecg-line { stroke-dasharray: 240; animation: ecg 2.6s linear infinite; }
+      .b-beam { animation: beam1 4.2s linear infinite; }
+      .bb1 { animation: barBob 1.8s ease-in-out infinite; transform-origin: 0 144px; }
+      .bb2 { animation: barBob 1.8s ease-in-out 0.3s infinite; transform-origin: 0 144px; }
+      .bb3 { animation: barBob 1.8s ease-in-out 0.6s infinite; transform-origin: 0 144px; }
+    </style>
+  </defs>
+
+  <!-- TILE 1: Live Pulse Waveform (8..272) -->
+  <rect x="8" y="8" width="264" height="168" rx="18" fill="#181920" stroke="#2B2D3A" stroke-width="1.4"/>
+  <rect class="b-beam" x="8" y="8" width="264" height="168" rx="18" fill="none" stroke="#3ECF8E" stroke-width="2" stroke-dasharray="95 745" stroke-linecap="round"/>
+  <circle class="pdot" cx="36" cy="36" r="6" fill="#3ECF8E" fill-opacity="0.3"/>
+  <circle cx="36" cy="36" r="4" fill="#3ECF8E"/>
+  <text x="50" y="40" fill="#3ECF8E" font-family="monospace" font-size="11" font-weight="800" letter-spacing="1.4">LIVE RHYTHM</text>
+  <!-- Animated Pulse Waveform -->
+  <path d="M28 96 L72 96 L84 74 L98 118 L112 62 L126 112 L138 88 L150 96 L250 96" fill="none" stroke="#262936" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="ecg-line" d="M28 96 L72 96 L84 74 L98 118 L112 62 L126 112 L138 88 L150 96 L250 96" fill="none" stroke="#3ECF8E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="28" y="142" fill="#F7F2E8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="15" font-weight="800">Building &amp; Shipping</text>
+  <text x="28" y="160" fill="#9CA3AF" font-family="monospace" font-size="11">MUMBAI · DAILY COMMITS</text>
+
+  <!-- TILE 2: Open Source Numbers (288..552) -->
+  <rect x="288" y="8" width="264" height="168" rx="18" fill="#181920" stroke="#2B2D3A" stroke-width="1.4"/>
+  <rect class="b-beam" x="288" y="8" width="264" height="168" rx="18" fill="none" stroke="#FF6B4A" stroke-width="2" stroke-dasharray="95 745" stroke-linecap="round" style="animation-delay: -1.4s;"/>
+  <text x="310" y="40" fill="#FF6B4A" font-family="monospace" font-size="11" font-weight="800" letter-spacing="1.4">OPEN SOURCE</text>
+
+  <text x="310" y="92" fill="#F7F2E8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="38" font-weight="900">9</text>
+  <text x="310" y="114" fill="#9CA3AF" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600">Public Repos</text>
+
+  <text x="416" y="92" fill="#FFC845" font-family="'Segoe UI', -apple-system, sans-serif" font-size="38" font-weight="900">8</text>
+  <text x="416" y="114" fill="#9CA3AF" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="600">Total Stars</text>
+
+  <!-- Animated Mini Bars -->
+  <rect class="bb1" x="496" y="124" width="6" height="20" rx="2" fill="#4C9AFF"/>
+  <rect class="bb2" x="506" y="114" width="6" height="30" rx="2" fill="#3ECF8E"/>
+  <rect class="bb3" x="516" y="108" width="6" height="36" rx="2" fill="#FF6B4A"/>
+  <rect class="bb1" x="526" y="118" width="6" height="26" rx="2" fill="#FFC845"/>
+  <text x="310" y="154" fill="#9CA3AF" font-family="monospace" font-size="11">17 TOTAL PROJECTS BUILT</text>
+
+  <!-- TILE 3: Language Mix (568..832) -->
+  <rect x="568" y="8" width="264" height="168" rx="18" fill="#181920" stroke="#2B2D3A" stroke-width="1.4"/>
+  <rect class="b-beam" x="568" y="8" width="264" height="168" rx="18" fill="none" stroke="#FFC845" stroke-width="2" stroke-dasharray="95 745" stroke-linecap="round" style="animation-delay: -2.8s;"/>
+  <text x="590" y="40" fill="#FFC845" font-family="monospace" font-size="11" font-weight="800" letter-spacing="1.4">LANGUAGE MIX</text>
+
+  <!-- Segmented Bar -->
+  <rect x="590" y="60" width="164" height="12" rx="6" fill="#FFC845"/>
+  <rect x="758" y="60" width="26" height="12" rx="6" fill="#4C9AFF"/>
+  <rect x="788" y="60" width="24" height="12" rx="6" fill="#3ECF8E"/>
+
+  <!-- Legend -->
+  <circle cx="596" cy="98" r="5" fill="#FFC845"/>
+  <text x="610" y="102" fill="#F7F2E8" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">JavaScript</text>
+  <text x="812" y="102" text-anchor="end" fill="#9CA3AF" font-family="monospace" font-size="12" font-weight="700">75%</text>
+
+  <circle cx="596" cy="124" r="5" fill="#4C9AFF"/>
+  <text x="610" y="128" fill="#F7F2E8" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">TypeScript</text>
+  <text x="812" y="128" text-anchor="end" fill="#9CA3AF" font-family="monospace" font-size="12" font-weight="700">12.5%</text>
+
+  <circle cx="596" cy="150" r="5" fill="#3ECF8E"/>
+  <text x="610" y="154" fill="#F7F2E8" font-family="'Segoe UI', sans-serif" font-size="13" font-weight="700">Python</text>
+  <text x="812" y="154" text-anchor="end" fill="#9CA3AF" font-family="monospace" font-size="12" font-weight="700">12.5%</text>
+</svg>

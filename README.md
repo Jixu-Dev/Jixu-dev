@@ -90,7 +90,7 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Jixu-Dev&background=181920&border=2B2D3A&stroke=2B2D3A&ring=FF6B4A&fire=FFC845&currStreakLabel=3ECF8E&sideLabels=9CA3AF&currStreakNum=F7F2E8&sideNums=F7F2E8&dates=6B7280" alt="GitHub Streak Stats" />
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/showcase/activity-pulse.svg" alt="Activity Pulse: Live Rhythm, Open Source Stats, and Language Mix" width="100%" />
 </p>
 
 <p align="center">
