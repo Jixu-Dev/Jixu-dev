@@ -1,32 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="190" viewBox="0 0 420 190" role="img" aria-label="Emotion AI Product">
-  <defs>
-    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.2" fill="#FF6B6B" fill-opacity="0.18"/>
-    </pattern>
-    <style>@keyframes bobFace { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } } .anim { animation: bobFace 2s ease-in-out infinite; }</style>
-  </defs>
-  <rect x="10" y="10" width="402" height="172" rx="18" fill="#141414"/>
-  <rect x="4" y="4" width="402" height="172" rx="18" fill="#FFF8E7" stroke="#141414" stroke-width="3.5"/>
-  <rect x="4" y="4" width="402" height="172" rx="18" fill="url(#dots)"/>
-  <rect x="18" y="16" width="84" height="24" rx="12" fill="#6BCB77" stroke="#141414" stroke-width="2.4"/>
-  <text x="60" y="32" text-anchor="middle" fill="#141414" font-family="monospace" font-size="11" font-weight="900">QUEST 02</text>
-  <rect x="310" y="16" width="80" height="24" rx="12" fill="#FFFFFF" stroke="#141414" stroke-width="2.4"/>
-  <text x="350" y="32" text-anchor="middle" fill="#141414" font-family="monospace" font-size="10.5" font-weight="900">OPEN ↗</text>
-  <g transform="translate(0, 12)">
-    
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="176" viewBox="0 0 420 176" role="img" aria-label="Emotion AI Product">
+  <defs><style>@keyframes bobFace { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } } .anim { animation: bobFace 2.4s ease-in-out infinite; }</style></defs>
+  <rect x="4" y="4" width="412" height="168" rx="20" fill="#181920" stroke="#2B2D3A" stroke-width="1.5"/>
+  <text x="24" y="34" fill="#FFC845" font-family="monospace" font-size="11" font-weight="700" letter-spacing="1.4">02 · PYTHON ML / TYPESCRIPT</text>
+  <text x="394" y="34" text-anchor="end" fill="#6B7280" font-family="monospace" font-size="13" font-weight="700">↗</text>
+  
+      <rect x="20" y="54" width="68" height="78" rx="16" fill="#22242E" stroke="#2F3241" stroke-width="1.5"/>
       <g class="anim">
-        <circle cx="52" cy="62" r="24" fill="#FFD93D" stroke="#141414" stroke-width="3"/>
-        <circle cx="44" cy="57" r="3.5" fill="#141414"/>
-        <circle cx="60" cy="57" r="3.5" fill="#141414"/>
-        <path d="M42 68c3 5 17 5 20 0" fill="none" stroke="#141414" stroke-width="3" stroke-linecap="round"/>
-        <path d="M24 47l6 3M74 47l6-3M52 30v6" stroke="#FF6B6B" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="54" cy="93" r="22" fill="#FFC845"/>
+        <circle cx="47" cy="89" r="3" fill="#181920"/>
+        <circle cx="61" cy="89" r="3" fill="#181920"/>
+        <path d="M46 98c2.5 4 13.5 4 16 0" fill="none" stroke="#181920" stroke-width="2.6" stroke-linecap="round"/>
       </g>
     
-  </g>
-  <text x="102" y="75" fill="#141414" font-family="'Comic Sans MS', 'Trebuchet MS', sans-serif" font-size="20.5" font-weight="900">Emotion AI Product</text>
-  <text x="102" y="101" fill="#333333" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600">AI-powered sentiment analysis with</text>
-  <text x="102" y="119" fill="#333333" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="600">Python ML & TypeScript UI.</text>
-  <rect x="102" y="134" width="288" height="26" rx="8" fill="#FFFFFF" stroke="#141414" stroke-width="2"/>
-  <circle cx="116" cy="147" r="4.5" fill="#FF6B6B" stroke="#141414" stroke-width="1.5"/>
-  <text x="128" y="151" fill="#141414" font-family="monospace" font-size="11.5" font-weight="900">Python · ML · TypeScript</text>
+  <text x="106" y="82" fill="#F7F2E8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="19.5" font-weight="800" letter-spacing="-0.3">Emotion AI Product</text>
+  <text x="106" y="108" fill="#9CA3AF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13">Real-time sentiment analysis engine</text>
+  <text x="106" y="126" fill="#9CA3AF" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13">with Python ML & modern UI.</text>
 </svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="42" viewBox="0 0 160 42" role="img" aria-label="Say Hello via Email">
+  <rect x="2" y="2" width="156" height="38" rx="19" fill="#FF6B4A"/>
+  <circle cx="23" cy="21" r="5" fill="#F7F2E8"/>
+  <text x="38" y="25" fill="#111218" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13" font-weight="800">Say Hello</text>
+  <text x="136" y="25" text-anchor="end" fill="#111218" font-family="monospace" font-size="12" font-weight="800">↗</text>
+</svg>

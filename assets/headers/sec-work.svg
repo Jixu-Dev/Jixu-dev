@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="44" viewBox="0 0 840 44" role="img" aria-label="01 Selected Work">
+  <text x="8" y="27" fill="#FF6B4A" font-family="monospace" font-size="12.5" font-weight="800" letter-spacing="2">01 /</text>
+  <text x="48" y="27" fill="#F7F2E8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="18" font-weight="800" letter-spacing="0.4">Selected Work</text>
+  <line x1="186" y1="22" x2="832" y2="22" stroke="#2B2D3A" stroke-width="1.5"/>
+  <circle cx="828" cy="22" r="4" fill="#FF6B4A"/>
+</svg>

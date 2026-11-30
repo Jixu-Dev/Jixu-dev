@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="176" height="42" viewBox="0 0 176 42" role="img" aria-label="Explore Repositories">
+  <rect x="2" y="2" width="172" height="38" rx="19" fill="#181920" stroke="#2B2D3A" stroke-width="1.5"/>
+  <circle cx="23" cy="21" r="5" fill="#FFC845"/>
+  <text x="38" y="25" fill="#F7F2E8" font-family="'Segoe UI', -apple-system, sans-serif" font-size="13" font-weight="700">Repositories</text>
+  <text x="152" y="25" text-anchor="end" fill="#9CA3AF" font-family="monospace" font-size="12" font-weight="700">↗</text>
+</svg>
