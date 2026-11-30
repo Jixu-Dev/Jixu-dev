@@ -92,11 +92,5 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/output/github-snake.gif" alt="Animated contribution snake" width="100%" />
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/jixu-footer.svg" alt="JIXU Editorial Footer" width="100%" />
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/output/github-snake.svg" alt="Animated snake eating Rohit's GitHub contributions" width="100%" />
 </p>
