@@ -1,75 +1,136 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/jixu-cartoon-banner.webp" alt="Cartoon portrait of Rohit building digital experiences at his desk" width="100%" />
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/jixu-hero-cartoon.jpg" alt="Cartoon illustration of Rohit (JIXU) coding in his creative tech studio with a robot sidekick" width="100%" />
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&size=22&duration=2600&pause=850&color=BDB0FF&center=true&vCenter=true&repeat=true&width=780&height=42&lines=Developer+%C2%B7+Designer+%C2%B7+Creative+Technologist;Building+thoughtful+web+experiences;Exploring+APIs%2C+data%2C+and+creative+code;Curiosity+into+useful+digital+things" alt="Animated introduction: developer, designer, creative technologist" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=23&duration=2400&pause=800&color=5CE1E6&center=true&vCenter=true&repeat=true&width=820&height=44&lines=HEY!+I'M+ROHIT+GOWDA+(JIXU)+%E2%9A%A1;Developer+%C2%B7+Designer+%C2%B7+Creative+Technologist;Crafting+Cartoon-Sharp+UIs+%26+Full-Stack+Systems;Exploring+AI%2C+Data+Analytics+%26+Interactive+Code" alt="Animated JIXU intro" />
 </p>
 
-<h1 align="center">Hey, I’m Rohit Gowda <sub>(JIXU)</sub></h1>
-<p align="center"><strong>Thoughtful design meets purposeful engineering.</strong><br/>Developer · Designer · Creative Technologist · Mumbai, India</p>
-
 <p align="center">
-  <a href="https://linkedin.com/in/rohit-g-career"><img src="https://img.shields.io/badge/LinkedIn-Connect-17151f?style=for-the-badge&logo=linkedin&logoColor=c2b5ff" alt="LinkedIn" /></a>
-  <a href="mailto:rohitgowda455@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-17151f?style=for-the-badge&logo=gmail&logoColor=c2b5ff" alt="Email" /></a>
-  <a href="https://github.com/Jixu-Dev"><img src="https://img.shields.io/badge/GitHub-Follow-17151f?style=for-the-badge&logo=github&logoColor=c2b5ff" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/rohit-g-career">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-1a162d?style=for-the-badge&logo=linkedin&logoColor=5ce1e6&labelColor=09080f" alt="LinkedIn" />
+  </a>
+  <a href="mailto:rohitgowda455@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Say_Hello-1a162d?style=for-the-badge&logo=gmail&logoColor=ff7edb&labelColor=09080f" alt="Email" />
+  </a>
+  <a href="https://github.com/Jixu-Dev?tab=repositories">
+    <img src="https://img.shields.io/badge/Quests-Explore_Repos-1a162d?style=for-the-badge&logo=github&logoColor=ffd166&labelColor=09080f" alt="Repositories" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=Jixu-Dev&style=for-the-badge&color=9a8cff&label=VISITORS&labelColor=09080f" alt="Profile Views" />
 </p>
 
----
-
-## A little about me
-
-I’m a Mumbai-based developer and designer who enjoys making useful digital experiences feel clear and considered. I bring interface design and frontend engineering together, and I’m also building experience with APIs, data, and developer tools.
-
-I learn by making things: trying an idea, working through the details, and improving it until the result is useful. I care about responsive layouts, accessible interactions, strong visual hierarchy, and code that stays understandable as a project grows.
-
-## What I work on
-
-| 🌐 Web experiences | ⚙️ APIs & data | 🎨 Interface craft |
-|:--|:--|:--|
-| Responsive websites, React applications, and clear user journeys. | REST services, database-backed features, analytics, and practical tooling. | Typography, layouts, visual systems, and interaction details. |
-
-## Featured builds
+<br/>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/featured-projects.gif" alt="Animated fan of four illustrated project cards" width="100%" />
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/headers/about.svg" alt="Origin Story - Who is JIXU" width="100%" />
 </p>
 
-| Project | What it does | Built with |
-|:--|:--|:--|
-| [**Jixu Entertainments ↗**](https://github.com/Jixu-Dev/jixu-entertainments) | A curated discovery experience for entertainment platforms and watchable stories. | Next.js · React · TypeScript |
-| [**Task Manager API ↗**](https://github.com/Jixu-Dev/task-manager-api) | A REST API for creating, organizing, and tracking tasks with database persistence. | Node.js · Express · MongoDB |
-| [**Pathfinding Visualizer ↗**](https://github.com/Jixu-Dev/Pathfinding-Algorithm-Visualizer) | An interactive grid for exploring shortest-path algorithms and their search process. | JavaScript · HTML · CSS |
-| [**JixuAnalyzer ↗**](https://github.com/Jixu-Dev/JixuAnalyzer) | A dashboard for exploring GitHub profiles, repositories, languages, and activity. | JavaScript · Vite · GitHub API |
-
-## My toolkit
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,nodejs,express,mongodb,python,tailwind,git,github,figma&perline=6" alt="React, Next.js, TypeScript, JavaScript, Node.js, Express, MongoDB, Python, Tailwind CSS, Git, GitHub, and Figma" />
-</p>
-<p align="center"><sub>Frontend · Backend · Data · Design</sub></p>
-
-## What I’m exploring
-
-I’m continuing to grow through hands-on projects and personal study, with an interest in data analytics, SQL, Python, Power BI, interface systems, and how small interaction details can make software easier to use.
-
-## How I approach a build
-
-**Understand the need** → **Shape the experience** → **Build the details** → **Test and refine**
-
-I aim for work that is useful first, visually coherent, responsive across screens, and easy to keep improving.
-
-## Say hello
-
-<p align="center">
-  <a href="mailto:rohitgowda455@gmail.com"><img src="https://img.shields.io/badge/EMAIL-rohitgowda455%40gmail.com-17151f?style=flat-square&logo=gmail&logoColor=c2b5ff" alt="Email Rohit" /></a>
-  <a href="https://linkedin.com/in/rohit-g-career"><img src="https://img.shields.io/badge/LINKEDIN-Rohit_Gowda-17151f?style=flat-square&logo=linkedin&logoColor=c2b5ff" alt="LinkedIn profile" /></a>
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/jixu-character-sheet.svg" alt="JIXU Player Bio and Skill Meters" width="100%" />
 </p>
 
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/jixu-superpowers-comic.jpg" alt="3-Panel Cartoon Comic Strip: UI Design Craft, Full-Stack Robot, and AI & Data Rocket" width="100%" />
+</p>
 
-<p align="center"><strong>Curious by nature. Building with care from Mumbai, India.</strong><br/>Have an idea? <a href="mailto:rohitgowda455@gmail.com">Let’s make it real ↗</a></p>
+<div align="center">
+
+| 🎨 **Interface Craft** | ⚡ **Full-Stack Engineering** | 🧠 **AI, Data & Exploration** |
+| :---: | :---: | :---: |
+| Typography, bold visual systems, responsive layouts & micro-interactions | React, Next.js, TypeScript, Node.js REST APIs & MongoDB backends | Python ML, SQL, Power BI, GitHub analytics & creative tooling |
+
+</div>
+
+<br/>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/output/github-snake.gif" alt="Animated snake moving across Rohit’s GitHub contribution graph" width="100%" />
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/headers/builds.svg" alt="Featured Builds - Click any card to launch" width="100%" />
+</p>
+
+<table align="center" width="100%">
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Jixu-Dev/jixu-entertainments">
+        <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/cards/entertainments.svg" alt="Jixu Entertainments" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Jixu-Dev/emotion-ai-product">
+        <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/cards/emotion-ai.svg" alt="Emotion AI Product" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Jixu-Dev/JixuAnalyzer">
+        <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/cards/jixuanalyzer.svg" alt="JixuAnalyzer" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Jixu-Dev/Pathfinding-Algorithm-Visualizer">
+        <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/cards/pathfinding.svg" alt="Pathfinding Visualizer" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/Jixu-Dev/ResuScan">
+        <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/cards/resuscan.svg" alt="ResuScan" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/Jixu-Dev/task-manager-api">
+        <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/cards/task-manager-api.svg" alt="Task Manager API" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/headers/toolkit.svg" alt="The Toolkit - Weapons and Power-Ups" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,nodejs,express,mongodb,python,git,github,figma&perline=6" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, Node.js, Express, MongoDB, Python, Git, GitHub, Figma" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/How_I_Build-Understand_%E2%86%92_Shape_%E2%86%92_Build_%E2%86%92_Refine-1a162d?style=for-the-badge&color=9a8cff&labelColor=09080f" alt="Build Workflow" />
+  <img src="https://img.shields.io/badge/Exploring-SQL_%C2%B7_Power_BI_%C2%B7_Data_Analytics-1a162d?style=for-the-badge&color=5ce1e6&labelColor=09080f" alt="Exploring" />
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/headers/stats.svg" alt="Live Telemetry - Stats, Streak and Snake" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Jixu-Dev&background=13111c&border=9a8cff&stroke=262040&ring=ff7edb&fire=ffd166&currStreakLabel=5ce1e6&sideLabels=f7f5ff&currStreakNum=ffffff&sideNums=ffffff&dates=9e98b5" alt="GitHub Streak Stats" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/output/github-snake.gif" alt="Animated snake eating Rohit's GitHub contribution graph" width="100%" />
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Jixu-Dev/Jixu-dev/main/assets/headers/connect.svg" alt="Team Up - Let's build something wild" width="100%" />
+</p>
+
+<p align="center">
+  <strong>Curious by nature. Building with care from Mumbai, India.</strong><br/>
+  Have a cool idea, product, or collaboration in mind? Let’s make it real! 🚀
+</p>
+
+<p align="center">
+  <a href="mailto:rohitgowda455@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-rohitgowda455%40gmail.com-ff7edb?style=for-the-badge&logo=gmail&logoColor=09080f&labelColor=09080f" alt="Email Rohit" />
+  </a>
+  <a href="https://linkedin.com/in/rohit-g-career">
+    <img src="https://img.shields.io/badge/LINKEDIN-Rohit_Gowda-5ce1e6?style=for-the-badge&logo=linkedin&logoColor=09080f&labelColor=09080f" alt="LinkedIn Profile" />
+  </a>
 </p>

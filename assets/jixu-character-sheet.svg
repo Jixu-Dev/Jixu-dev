@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="214" viewBox="0 0 840 214" role="img" aria-label="JIXU Character Sheet and Origin Story">
+  <defs>
+    <linearGradient id="cs-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#19152b"/>
+      <stop offset="100%" stop-color="#100e1c"/>
+    </linearGradient>
+    <pattern id="cs-dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#9a8cff" fill-opacity="0.12"/>
+    </pattern>
+    <style>
+      @keyframes pulseBar { 0%, 100% { opacity: 0.9; } 50% { opacity: 1; } }
+      .bar { animation: pulseBar 2.8s ease-in-out infinite; }
+    </style>
+  </defs>
+  <!-- Offset comic shadow -->
+  <rect x="10" y="10" width="822" height="196" rx="18" fill="#5ce1e6"/>
+  <!-- Main panel -->
+  <rect x="4" y="4" width="822" height="196" rx="18" fill="url(#cs-bg)" stroke="#09080f" stroke-width="3.5"/>
+  <rect x="4" y="4" width="822" height="196" rx="18" fill="url(#cs-dots)"/>
+
+  <!-- Left: Comic Speech Bubble Bio -->
+  <rect x="24" y="22" width="446" height="160" rx="16" fill="#211b3a" stroke="#9a8cff" stroke-width="2.5"/>
+  <rect x="38" y="12" width="154" height="22" rx="11" fill="#ffd166" stroke="#09080f" stroke-width="2.2"/>
+  <text x="115" y="27" text-anchor="middle" fill="#09080f" font-family="monospace" font-size="11" font-weight="900">PLAYER BIO // JIXU</text>
+
+  <text x="42" y="56" fill="#ffffff" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="16" font-weight="800">Hey! I'm Rohit Gowda — crafting digital</text>
+  <text x="42" y="78" fill="#ffffff" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="16" font-weight="800">experiences that feel sharp, fast &amp; alive.</text>
+
+  <text x="42" y="108" fill="#cfcbe0" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">I blend interface design with full-stack engineering,</text>
+  <text x="42" y="128" fill="#cfcbe0" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">APIs, and AI/data tooling — learning by shipping</text>
+  <text x="42" y="148" fill="#cfcbe0" font-family="'Segoe UI', Arial, sans-serif" font-size="13.5">real products and sweating the tiny UX details.</text>
+
+  <text x="42" y="170" fill="#5ce1e6" font-family="monospace" font-size="11.5" font-weight="700">⚡ MOTTO: Thoughtful design meets purposeful code.</text>
+
+  <!-- Right: Cartoon RPG Stats -->
+  <rect x="490" y="22" width="316" height="160" rx="16" fill="#141122" stroke="#5ce1e6" stroke-width="2.5"/>
+  <rect x="504" y="12" width="136" height="22" rx="11" fill="#ff7edb" stroke="#09080f" stroke-width="2.2"/>
+  <text x="572" y="27" text-anchor="middle" fill="#09080f" font-family="monospace" font-size="11" font-weight="900">SKILL METERS</text>
+
+  <!-- Stat 1 -->
+  <text x="510" y="54" fill="#f7f5ff" font-family="monospace" font-size="12" font-weight="800">UI / UX CRAFT</text>
+  <text x="786" y="54" text-anchor="end" fill="#ffd166" font-family="monospace" font-size="12" font-weight="800">95%</text>
+  <rect x="510" y="60" width="276" height="12" rx="6" fill="#262040" stroke="#09080f" stroke-width="1.5"/>
+  <rect class="bar" x="510" y="60" width="262" height="12" rx="6" fill="#ffd166"/>
+
+  <!-- Stat 2 -->
+  <text x="510" y="90" fill="#f7f5ff" font-family="monospace" font-size="12" font-weight="800">FRONTEND &amp; REACT</text>
+  <text x="786" y="90" text-anchor="end" fill="#5ce1e6" font-family="monospace" font-size="12" font-weight="800">94%</text>
+  <rect x="510" y="96" width="276" height="12" rx="6" fill="#262040" stroke="#09080f" stroke-width="1.5"/>
+  <rect class="bar" x="510" y="96" width="259" height="12" rx="6" fill="#5ce1e6"/>
+
+  <!-- Stat 3 -->
+  <text x="510" y="126" fill="#f7f5ff" font-family="monospace" font-size="12" font-weight="800">APIs &amp; BACKEND</text>
+  <text x="786" y="126" text-anchor="end" fill="#9a8cff" font-family="monospace" font-size="12" font-weight="800">88%</text>
+  <rect x="510" y="132" width="276" height="12" rx="6" fill="#262040" stroke="#09080f" stroke-width="1.5"/>
+  <rect class="bar" x="510" y="132" width="243" height="12" rx="6" fill="#9a8cff"/>
+
+  <!-- Stat 4 -->
+  <text x="510" y="162" fill="#f7f5ff" font-family="monospace" font-size="12" font-weight="800">AI, DATA &amp; CURIOSITY</text>
+  <text x="786" y="162" text-anchor="end" fill="#ff7edb" font-family="monospace" font-size="12" font-weight="800">100%</text>
+  <rect x="510" y="168" width="276" height="10" rx="5" fill="#262040" stroke="#09080f" stroke-width="1.5"/>
+  <rect class="bar" x="510" y="168" width="276" height="10" rx="5" fill="#ff7edb"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="186" viewBox="0 0 420 186" role="img" aria-label="Task Manager API">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a162d"/>
+      <stop offset="100%" stop-color="#110f1d"/>
+    </linearGradient>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#5ce1e6" fill-opacity="0.12"/>
+    </pattern>
+  </defs>
+  <rect x="10" y="10" width="402" height="168" rx="18" fill="#5ce1e6"/>
+  <rect x="4" y="4" width="402" height="168" rx="18" fill="url(#bg)" stroke="#09080f" stroke-width="3.5"/>
+  <rect x="4" y="4" width="402" height="168" rx="18" fill="url(#dots)"/>
+  <rect x="20" y="16" width="82" height="22" rx="11" fill="#ffd166" stroke="#09080f" stroke-width="2.2"/>
+  <text x="61" y="31" text-anchor="middle" fill="#09080f" font-family="monospace" font-size="11" font-weight="900">QUEST 06</text>
+  <rect x="312" y="16" width="78" height="22" rx="11" fill="#262040" stroke="#5ce1e6" stroke-width="1.8"/>
+  <text x="351" y="31" text-anchor="middle" fill="#5ce1e6" font-family="monospace" font-size="10.5" font-weight="800">OPEN ↗</text>
+  <g transform="translate(0, 12)">
+    
+      <ellipse cx="53" cy="46" rx="22" ry="8" fill="#5ce1e6" stroke="#09080f" stroke-width="3"/>
+      <path d="M31 46 v16 c0 4.5 9.8 8 22 8 s22-3.5 22-8 V46" fill="#9a8cff" stroke="#09080f" stroke-width="3"/>
+      <path d="M31 62 v16 c0 4.5 9.8 8 22 8 s22-3.5 22-8 V62" fill="#251d42" stroke="#09080f" stroke-width="3"/>
+      <path d="M55 52l-6 9h5l-2 8 7-10h-5z" fill="#ffd166"/>
+    
+  </g>
+  <text x="102" y="74" fill="#ffffff" font-family="'Trebuchet MS', 'Segoe UI', sans-serif" font-size="21" font-weight="900">Task Manager API</text>
+  <text x="102" y="100" fill="#cfcbe0" font-family="'Segoe UI', Arial, sans-serif" font-size="13">RESTful task management backend</text>
+  <text x="102" y="118" fill="#cfcbe0" font-family="'Segoe UI', Arial, sans-serif" font-size="13">with persistent cloud storage.</text>
+  <rect x="102" y="132" width="286" height="26" rx="8" fill="#0d0b14" stroke="#342d52" stroke-width="1.5"/>
+  <circle cx="116" cy="145" r="4" fill="#5ce1e6"/>
+  <text x="128" y="149" fill="#e5e1f7" font-family="monospace" font-size="11.5" font-weight="700">Node.js · Express · MongoDB</text>
+</svg>
